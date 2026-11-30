@@ -1,11 +1,11 @@
 {
     "tag": "v1.1.7",
-    "build": 1010701,
+    "build": 1010702,
     "title": "Music Player v1.1.7",
-    "notes": "Mix & Match otomatis nyampur artis senada sejak lagu ke-2 dan selalu variatif di setiap pencarian\nFilter anti-cover & anti-lompat bahasa agar radio tetap fokus ke musik asli\nTampilan playlist dan sidebar lebih bersih tanpa tombol X atau kartu Buat playlist yang mengganggu\nPerbaikan kecepatan lirik (dukungan tag offset LRC) plus tombol Sync ±0.5 detik per lagu\nDeteksi update berbasis nomor build agar hotfix kecil di versi sama tetap terdeteksi",
+    "notes": "Mix & Match otomatis nyampur artis senada sejak lagu ke-2 dan selalu variatif di setiap pencarian\nFilter anti-cover & anti-lompat bahasa agar radio tetap fokus ke musik asli\nTampilan playlist dan sidebar lebih bersih plus tombol Play, Tambah lagu & Edit rapi di layar HP\nPerbaikan kecepatan lirik (dukungan tag offset LRC) plus tombol Sync ±0.5 detik per lagu\nDeteksi update instan berbasis nomor build agar hotfix kecil di versi sama langsung terdeteksi",
     "download_url": "https://github.com/h3rwthme/Music-/releases/download/v1.1.7/music-player.apk",
     "page_url": "https://github.com/h3rwthme/Music-/releases/tag/v1.1.7",
-    "size_bytes": 9223946,
-    "sha256": "5a9d95106242e37e0f63458232a01b721fae3a46c95147dacf04c6503839162a",
-    "published_at": "2026-11-30T12:50:18Z"
+    "size_bytes": 9223945,
+    "sha256": "babb2c196d8076b4e3289f9019133afa96c0e0e86d73c320a0d78665eb33ef5d",
+    "published_at": "2026-11-30T13:43:01Z"
 }
