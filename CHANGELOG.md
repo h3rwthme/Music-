@@ -2,6 +2,17 @@
 
 All notable releases of **Music Player** are documented here.
 
+## [v1.1.5] - 2026-11-30
+
+### Fixed & Improved
+- **Playlist Playback Lock & Session Persistence**: Fixed playlists (including imported YouTube/Spotify/Apple Music playlists) unexpectedly shuffling into unknown tracks or exiting the playlist when closing the app or locking the screen. `SmartRadio` now strictly stays out of active playlists/albums, native Android queue sync expanded from 20 to 200 tracks, and full active playlist session (`source_name`, `source_ids`, `played`) is persisted and restored on restart.
+- **Refreshed Remove (`×`) Button & Playlist Track Reorder/Delete Editor**: Redesigned the per-track `×` remove button on playlists and upgraded the **Edit** playlist sheet to support full track reordering (1-tap up/down + drag-and-drop) and deleting tracks with Reset/Save safety, syncing live to the active queue.
+- **Accurate Smart Shuffle & Mix & Match**: Replaced local-only Smart Shuffle with online playlist-consensus curation (`rank_smart_shuffle_candidates`) interleaving 1 matched track every 3 playlist songs; hardened Mix & Match (`SmartRadio` + native Android) against DJ/koplo/dangdut/remix/karaoke/1-hour compilations, short skits, language drift, and fallback races.
+- **Expanded Home Albums, Trending & Revamped Pop Hits Mix**: Expanded built-in catalog from 12 to 39 verified Indo + Global albums and 32 artists, added a dedicated **Daftar Album Pilihan** shelf and always-fresh **Rilis Baru** on Home, and launched vibrant 2×2 collage **Mix Pilihan** cards (**Pop Hits Mix**, **Indie & Senja Mix**, **Rock & Alt Mix**, **R&B & Late Night**) with artist-diversified tracks.
+
+### Build
+- Standalone signed Android `arm64-v8a` APK (`versionCode=10105`, `8.7 MB`, `v1+v2+v3` signed, 69/69 Rust unit tests passing).
+
 ## [v1.1.4] - 2026-11-28
 
 ### Fixed & Improved
