@@ -1,10 +1,10 @@
 {
-    "tag": "v1.1.5",
-    "title": "Music Player v1.1.5",
-    "notes": "Playlist tidak lagi lompat ke lagu asing atau keluar saat aplikasi dimatikan\nEdit playlist gaya Spotify dengan drag & drop sentuh 60fps dan tombol hapus baru\nWidget layar utama baru bergradien warna cover dengan progress bar dan kontrol kaca\nDukungan otomatis Dynamic Bar / Dynamic Island Android (Infinix, Tecno, Realme, dll)\nShuffle Pintar, Mix & Match, Daftar Album, Trending, dan Pop Hits Mix diperbarui",
-    "download_url": "https://github.com/h3rwthme/Music-/releases/download/v1.1.5/music-player.apk",
-    "page_url": "https://github.com/h3rwthme/Music-/releases/tag/v1.1.5",
-    "size_bytes": 9166602,
-    "sha256": "adf2c27d3b026a6892c6d28034b882b0d96913e8a5e27731c4289c3cf27bca97",
-    "published_at": "2026-11-30T11:44:13Z"
+    "tag": "v1.1.6",
+    "title": "Music Player v1.1.6",
+    "notes": "Sekali dengar langsung tersimpan offline beserta lirik sinkronnya\nPutar 1 playlist otomatis mengunduh seluruh lagunya di background plus tombol Unduh 1-ketuk\nPerbaikan lirik LRCLIB lebih akurat sesuai judul, artis, dan durasi lagu\nPerbaikan UI tablet agar bar lagu tidak lagi kepencet saat swipe-up keluar aplikasi\nPengaturan batas penyimpanan offline (500 MB / 1 GB / 2 GB / Tanpa batas) dan mode Wi-Fi",
+    "download_url": "https://github.com/h3rwthme/Music-/releases/download/v1.1.6/music-player.apk",
+    "page_url": "https://github.com/h3rwthme/Music-/releases/tag/v1.1.6",
+    "size_bytes": 9211658,
+    "sha256": "5c4c47a2d84a0b314ea7d477917302450be38ae860de583fe49a7fd0699bbe2e",
+    "published_at": "2026-11-30T12:11:49Z"
 }

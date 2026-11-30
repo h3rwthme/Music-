@@ -2,6 +2,17 @@
 
 All notable releases of **Music Player** are documented here.
 
+## [v1.1.6] - 2026-11-30
+
+### Added & Fixed
+- **Auto-Offline on First Play & Auto-Offline Whole Playlist**: Every song played automatically caches both full M4A audio and matched lyrics locally with an inline green Offline badge on song rows; playing any playlist automatically downloads its remaining tracks gently in the background, alongside a 1-tap Offline Download button with live progress (`X/Y`) on playlists & albums.
+- **Offline Storage Manager in Settings**: Added configurable auto-offline storage cap (`500 MB`, `1 GB` default, `2 GB`, or `Unlimited`), Wi-Fi-only playlist download option (`AndroidMedia.isOnWifi()`), live MB & track readout, and 1-tap cache cleanup.
+- **Strict LRCLIB Lyrics Matching & Offline Lyrics Cache**: Fixed mismatched/random lyrics by cleaning title suffixes (`(Official Video)`, `[Remastered]`, `(feat.)`), querying LRCLIB exact `/api/get` with song duration first, strictly scoring `/api/search` results on artist, title, and duration tolerance (returning unavailable instead of wrong-artist lyrics), and caching matched lyrics to `filesDir/lyrics_cache`.
+- **Tablet Bottom Gesture Safe Zone**: Lifted `.player-bar` into a sleek floating dock above the Android bottom swipe-up gesture strip on touch tablets (`@media (min-width: 900px) and (pointer: coarse)`) and added vertical-swipe & bottom-edge touch guards in `player_bridge.js` so swiping up to close/minimize the app never triggers the seek bar or opens the player.
+
+### Build
+- Standalone signed Android `arm64-v8a` APK (`versionCode=10106`, `8.8 MB`, `v1+v2+v3` signed, 70/70 Rust unit tests passing).
+
 ## [v1.1.5] - 2026-11-30
 
 ### Fixed & Improved
