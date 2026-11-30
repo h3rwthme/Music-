@@ -1,10 +1,10 @@
 {
     "tag": "v1.1.5",
     "title": "Music Player v1.1.5",
-    "notes": "Playlist tidak lagi lompat ke lagu asing atau keluar saat aplikasi dimatikan\nTombol hapus X diperbarui dan mode Edit bisa atur urutan serta hapus lagu\nShuffle Pintar dan Mix & Match lebih akurat tanpa lagu acak\nDaftar Album, Trending Now, dan Pop Hits Mix di Beranda makin lengkap",
+    "notes": "Playlist tidak lagi lompat ke lagu asing atau keluar saat aplikasi dimatikan\nEdit playlist gaya Spotify dengan drag & drop sentuh 60fps dan tombol hapus baru\nWidget layar utama baru bergradien warna cover dengan progress bar dan kontrol kaca\nDukungan otomatis Dynamic Bar / Dynamic Island Android (Infinix, Tecno, Realme, dll)\nShuffle Pintar, Mix & Match, Daftar Album, Trending, dan Pop Hits Mix diperbarui",
     "download_url": "https://github.com/h3rwthme/Music-/releases/download/v1.1.5/music-player.apk",
     "page_url": "https://github.com/h3rwthme/Music-/releases/tag/v1.1.5",
-    "size_bytes": 9158185,
-    "sha256": "404211b51e20fa75b96851f1441cbb3872bc2b0ca5dece8f469184d5878bfead",
-    "published_at": "2026-11-30T11:22:00Z"
+    "size_bytes": 9166602,
+    "sha256": "adf2c27d3b026a6892c6d28034b882b0d96913e8a5e27731c4289c3cf27bca97",
+    "published_at": "2026-11-30T11:44:13Z"
 }
