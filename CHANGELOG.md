@@ -2,6 +2,24 @@
 
 All notable releases of **Music Player** are documented here.
 
+## [v1.2.0] - 2026-11-30
+
+### Added & Overhauled
+- **Smart Taste Engine & Authentic Genre Classifier (`src/state/taste.rs`)**: Analyzes weighted daily listening stats (`ListenLog`), likes, custom playlists, recents, and onboarding picks to build a live user taste profile. Accurately classifies online tracks into real musical clusters (**Religi & Sholawat**, **Indie & Senja**, **Pop**, **Rock & Alt**, **R&B & Soul**, **Acoustic & Folk**, **Chill & Lo-fi**, **Hip-Hop**, **K-Pop**, **J-Pop & Anime**, **Dangdut & Koplo**, **Electronic**) instead of defaulting everything to `"pop"`, and strips leaked dates (`Feb 21, 2024, Sabyan` → `Sabyan`) from YouTube Music artist names.
+- **Personalized Daily Mix 1–4, True Artist Mixes, Daylist & Online-Enriched Mixes/Genres**:
+  - New **Daily Mix untuk kamu** (`dailymix.<genre>`) cards on Home grouped cleanly by real taste clusters with strict cluster compatibility guards (Sholawat Mix can never mix in NIKI or Maliq & D'Essentials!).
+  - **Mix buat kamu** (`MixCard`) now opens a genuine Artist Mix (`mix.artist.<id>`) combining that artist's songs with online related artists instead of a plain Artist page.
+  - **Mix Pilihan**, **Daylist**, and **Explore → Jelajahi semua** (expanded to 12 genres including Religi & Sholawat, K-Pop, J-Pop, Dangdut) now dynamically enrich with online `/api/related` & `/api/search` tracks, eliminating empty genres (`Acoustic` = 0) and fixing `diversify_by_artist`'s `rotate_left` bug that previously pushed top matches to the back.
+- **Spotify Sound Capsule-Style Stats Dashboard + Upgraded Story Recap (`/recap`)**:
+  - Redesigned Recap into an interactive scrollable Stats Dashboard with month/all-time selector, 4 KPI cards (Listening Time + MoM `%`, Total Plays + unique songs/artists, Longest Streak, Daily Average + listener persona), multi-color **DNA Musik Kamu** genre breakdown, **Aktivitas Harian** & **Jam Favorit 24 Jam** charts, clickable **Top 10 Songs** (with 1-tap **Simpan playlist**) & **Top 10 Artists**, plus full-screen **Story Recap** mode (now with Pause button, keyboard navigation, and proper timer reset on month switch).
+  - Fixed `ListenTracker` first-run `bootstrap()` bug that previously swallowed new users' first sessions into `legacy`, persisted top 150 `user.stats` tracks into `cached_songs` so online favorites never disappear from Recap/Wrapped, and fixed fabricated January/20:00 fallbacks in `Wrapped`.
+- **Full-Stack P0/P1 Bug Sweep**:
+  - Debounced `localStorage` persistence (`3s` + `visibilitychange`/`pagehide` flush) and excluded embedded `featured_catalog.json` entries from `localStorage` to eliminate 1-second playback stutter and quota loss.
+  - Fixed Smart Radio **Previous** button queue wipe, removed the `player_state` vs `SmartRadio` `/api/related` fetch race, switched skip detection (`<30s`) to actual playback position, fixed fake Download buttons on Mobile & Desktop Player screens (`pin_offline_track` + lyrics), fixed `Repeat One` play count, `Repeat All + Shuffle`, stream-error auto-skip, `NativeTrackChanged` ghost artists, Wi-Fi-only auto-offline retry, reactive `ArtistPage`/`CollectionPage` navigation, Library sorting/search, Settings `Autoplay` sync & 2-tap cache clear confirmation, Onboarding Back/return & artist dedup, cleaned `featured_catalog.json` duplicates/moods, and added `/api/related` to desktop `tools/ytm_server.py`.
+
+### Build
+- Standalone signed Android `arm64-v8a` APK (`versionCode=1020001`, `8.9 MB`, `v1+v2+v3` signed, 76/76 Rust unit tests passing).
+
 ## [v1.1.7] - 2026-11-30
 
 ### Added & Fixed
