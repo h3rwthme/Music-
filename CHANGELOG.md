@@ -5,6 +5,8 @@ All notable releases of **Music Player** are documented here.
 ## [v1.2.1] - 2026-12-01
 
 ### Fixed & Added
+- **Instagram Story Share Cards (`src/components/share_sheet.rs`, `src/services/share.rs`, `assets/js/share_card.js`, `android/UiExtras.kt`)**:
+  - Added shareable visual IG Story cards (9:16 high-res canvas export) for Songs, selected Lyrics quotes, Playlists/Albums, Recap slides, and Wrapped posters, backed by native Android `ShareBridge` (`FileProvider` direct IG Story intent, system share sheet, and Save to Gallery).
 - **Verified Offline Download Engine & Non-Blocking Playlist Downloads (`android/MainActivity.kt`, `src/services/source.rs`, `src/pages/collection.rs`, `src/components/smart_radio.rs`, `src/components/song_row.rs`)**:
   - Added strict disk-file verification (`verifyCachedAudioFile`: full `Content-Length` match, min 32 KB, MP4 `ftyp`/WebM `EBML` magic-byte check, atomic `index.json` writes) so truncated/corrupted downloads are never marked complete or given fake green checkmarks.
   - Indexed `songIds`, normalized title, and normalized artist in `DiskCacheEntry` (`findCompletedCache`) and persisted resolved `yt:<videoId>` back to the catalog so Spotify-imported tracks play 100% offline in Airplane Mode without turning `"Unavailable"`.
@@ -18,7 +20,7 @@ All notable releases of **Music Player** are documented here.
   - Automatically presents the redesigned Update popup once per new release (`mp.update_prompted`), fixed toggle thumb/track visibility in dark theme, and added missing `configChanges` (`smallestScreenSize`, etc.) in `AndroidManifest.xml` so expanding from Android floating/pop-up window to full screen no longer restarts the active song.
 
 ### Build
-- Standalone signed Android `arm64-v8a` APK (`versionCode=1020101`, `8.9 MB`, `v1+v2+v3` signed, 84/84 Rust unit tests passing).
+- Standalone signed Android `arm64-v8a` APK (`versionCode=1020102`, `9.0 MB`, `v1+v2+v3` signed, 85/85 Rust unit tests passing).
 
 ## [v1.2.0] - 2026-11-30
 

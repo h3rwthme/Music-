@@ -1,11 +1,11 @@
 {
     "tag": "v1.2.1",
-    "build": 1020101,
+    "build": 1020102,
     "title": "Music Player v1.2.1",
-    "notes": "Perbaikan penuh mesin Download & Offline: verifikasi file audio lengkap, lagu import Spotify bisa diputar 100% offline, sinkronisasi centang nyata, dan pemutaran tetap lancar saat playlist sedang diunduh\nRecap 9 slide penuh warna ala Spotify Wrapped + Dashboard berwarna + halaman Riwayat Harian per tanggal & album\nWidget Android baru 3 ukuran (2×2, 3×2, 4×2) dengan latar blur album & progress hidup\nPopup pembaruan otomatis sekali per rilis, perbaikan warna tombol toggle, dan lagu tidak ulang dari awal saat keluar dari mode floating window",
+    "notes": "Kartu Share Instagram Story: bagikan lagu, potongan lirik, playlist, album, Recap, & Wrapped langsung ke IG Story atau galeri\nPerbaikan penuh mesin Download & Offline: verifikasi file audio lengkap, lagu import Spotify bisa diputar 100% offline, sinkronisasi centang nyata, dan pemutaran tetap lancar saat playlist sedang diunduh\nRecap 9 slide penuh warna ala Spotify Wrapped + Dashboard berwarna + halaman Riwayat Harian per tanggal & album\nWidget Android baru 3 ukuran (2×2, 3×2, 4×2) dengan latar blur album & progress hidup\nPopup pembaruan otomatis sekali per rilis, perbaikan warna tombol toggle, dan lagu tidak ulang dari awal saat keluar dari mode floating window",
     "download_url": "https://github.com/h3rwthme/Music-/releases/download/v1.2.1/music-player.apk",
     "page_url": "https://github.com/h3rwthme/Music-/releases/tag/v1.2.1",
-    "size_bytes": 9375811,
-    "sha256": "b4d1e7f8f44db1f26b1a80e15d6cd172c1578d152950e3cafd86f4dc61e22d0c",
-    "published_at": "2026-12-01T15:06:32Z"
+    "size_bytes": 9404482,
+    "sha256": "f67fda0bbf51e5fd3c67fbddd3ac22d01319f95eb14357687ed358f2071299b8",
+    "published_at": "2026-12-01T15:46:31Z"
 }
