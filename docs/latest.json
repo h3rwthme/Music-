@@ -1,11 +1,11 @@
 {
-    "tag": "v1.2.2",
-    "build": 1020202,
-    "title": "Music Player v1.2.2",
-    "notes": "Kartu Bagikan 9:16 untuk Lagu, Lirik, Playlist, & Album dengan 5 tema warna (Album, Onyx, Limau, Kobalt, Kertas) dan tata letak sheet Bagikan lebih rapi\nShare lagu langsung dari layar Pemutar (HP & desktop) dan menu titik tiga\nTombol Share khusus di layar Lirik: pilih otomatis baris aktif atau ketuk hingga 5 baris lirik lalu bagikan ke IG Story, WA, Telegram, atau salin kutipan\nShare Playlist & Album dengan kolase cover 2×2 + daftar lagu, serta fitur Bagikan Playlist & Salin Kode (MPPL1) yang bisa langsung di-import teman di Library → Import playlist\nPerbaikan cache pembaruan APK agar update patch di versi yang sama selalu memasang build terbaru",
-    "download_url": "https://github.com/h3rwthme/Music-/releases/download/v1.2.2/music-player.apk",
-    "page_url": "https://github.com/h3rwthme/Music-/releases/tag/v1.2.2",
-    "size_bytes": 9429238,
-    "sha256": "53fb961acddafcc4f0562c32edc542a0044a28297833b3dff962545294036d1d",
-    "published_at": "2026-12-01T16:39:01Z"
+    "tag": "v1.2.3",
+    "build": 1020301,
+    "title": "Music Player v1.2.3",
+    "notes": "Halaman Artis ala Spotify: tampilkan jumlah pendengar bulanan asli di bawah nama artis serta daftar lagu Populer sesuai urutan Top Songs lengkap dengan jumlah diputar di setiap baris\nDesain ulang Widget Android 2×2, 3×2, & 4×2: latar Onyx elegan dengan semburat cahaya warna album, font Plus Jakarta Sans, logo baru, dan progress bar tipis\nKartu Share Lirik makin fleksibel: pilih gaya Kotak atau Tanpa kotak, serta penyempurnaan tampilan kartu Share & Recap",
+    "download_url": "https://github.com/h3rwthme/Music-/releases/download/v1.2.3/music-player.apk",
+    "page_url": "https://github.com/h3rwthme/Music-/releases/tag/v1.2.3",
+    "size_bytes": 9499093,
+    "sha256": "0dfe3830d1891afc6bdb49e489a62a854c8f25c920e515e4af9060f8f0662bd0",
+    "published_at": "2026-12-01T17:52:30Z"
 }

@@ -2,6 +2,21 @@
 
 All notable releases of **Music Player** are documented here.
 
+## [v1.2.3] - 2026-12-02
+
+### Added & Upgraded
+- **Spotify-Style Artist Monthly Listeners & Real Popular Tracks (`android/MainActivity.kt`, `tools/ytm_server.py`, `src/pages/artist.rs`, `src/components/song_row.rs`, `src/state/catalog_rank.rs`, `src/services/source.rs`)**:
+  - Fetches live YouTube Music **monthly audience / listeners** (`monthlyListenerCount`, with subscriber fallback) and renders formatted Indonesian counts right below the artist name (`16,1 jt pendengar bulanan`).
+  - Extracts real artist **Top Songs** (up to 25 ranked tracks via InnerTube `browse` + expanded playlist endpoint) with live play counts (`344M plays` → `344 jt diputar`), ranking the Popular section by true popularity & play count instead of overriding mega-hits with quiet new singles.
+  - Supports artist name lookup fallback (`?name=...`) so built-in catalog artists and slug artist IDs also display live monthly listeners and play counts.
+- **Redesigned Android Home Screen Widgets (`2×2`, `3×2`, `4×2`) (`android/UiExtras.kt`, `android/res/layout/widget_*.xml`, `android/res/font/`, `android/res/drawable/`)**:
+  - Upgraded widget aesthetic to sleek Onyx (`#161618`) with subtle radial album-tint corner glow, custom bundled `Plus Jakarta Sans` widget typography (`jakarta_semibold` / `jakarta_extrabold`), refreshed `ic_widget_logo`, and sleek thin progress bar (`widget_progress_thin`).
+- **Lyrics Share Card "Kotak" vs "Tanpa Kotak" Style & Share/Recap Polish (`src/components/share_sheet.rs`, `assets/js/share_card.js`, `src/pages/recap.rs`)**:
+  - Added live toggle between **Kotak** (framed card) and **Tanpa kotak** (frameless full-bleed) styles for Lyrics share cards, along with refined share card & Recap visual polish.
+
+### Build
+- Standalone signed Android `arm64-v8a` APK (`versionCode=1020301`, `9.1 MB`, `v1+v2+v3` signed, 89/89 Rust unit tests passing).
+
 ## [v1.2.2] - 2026-12-01
 
 ### Added & Upgraded
