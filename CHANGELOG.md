@@ -2,6 +2,23 @@
 
 All notable releases of **Music Player** are documented here.
 
+## [v1.2.2] - 2026-12-01
+
+### Added & Upgraded
+- **1-Tap Direct Instagram Story Share + 5 Card Themes (`android/UiExtras.kt`, `android/AndroidManifest.xml`, `assets/js/share_card.js`, `src/components/share_sheet.rs`)**:
+  - Added native Android `com.instagram.share.ADD_TO_STORY` intent (`ShareBridge.shareToInstagramStory`) with Android 11+ `<queries>` package visibility and automatic fallback to system share sheet when Instagram isn't installed.
+  - Added 5 live-previewed 9:16 Story card themes (**Album**, **Onyx**, **Sunset**, **Aurora**, **Kertas**) and redesigned floating glass card frames for songs, lyrics, and playlists.
+- **Share Song Directly from Player (`src/pages/player.rs`)**:
+  - Added 1-tap Share buttons right on the Mobile Player header (replacing the placeholder Cast button) and Desktop/Tablet `PlayerPage` header, plus quick text/link sharing and copy.
+- **Visible Share Button & 5-Line Quote Picker on Lyrics (`src/pages/lyrics.rs`, `src/components/lyrics/lyrics_view.rs`)**:
+  - Added a dedicated Share button in the Lyrics header (for both synced and static lyrics) that immediately enters selection mode with the active lines pre-selected, supports up to 5 lyric lines with dynamic font auto-scaling, and shares directly to IG Story or copies formatted quotes.
+- **Shareable & Importable Playlists + 2×2 Collage IG Story Cards (`src/pages/collection.rs`, `src/services/share.rs`, `src/services/source.rs`, `src/components/import_playlist_sheet.rs`)**:
+  - Upgraded Playlist/Album/Mix Story cards with automatic 2×2 album cover collages and a 5-track preview (`Title — Artist`) using live online-enriched track lists.
+  - Added **Bagikan Playlist** & **Salin Kode** (`MPPL1:<base64url>` embedded inside a readable tracklist message) and native support in **Library → Import playlist** to paste and instantly recreate shared Music Player playlists.
+
+### Build
+- Standalone signed Android `arm64-v8a` APK (`versionCode=1020201`, `9.0 MB`, `v1+v2+v3` signed, 87/87 Rust unit tests passing).
+
 ## [v1.2.1] - 2026-12-01
 
 ### Fixed & Added
