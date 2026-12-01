@@ -2,6 +2,24 @@
 
 All notable releases of **Music Player** are documented here.
 
+## [v1.2.1] - 2026-12-01
+
+### Fixed & Added
+- **Verified Offline Download Engine & Non-Blocking Playlist Downloads (`android/MainActivity.kt`, `src/services/source.rs`, `src/pages/collection.rs`, `src/components/smart_radio.rs`, `src/components/song_row.rs`)**:
+  - Added strict disk-file verification (`verifyCachedAudioFile`: full `Content-Length` match, min 32 KB, MP4 `ftyp`/WebM `EBML` magic-byte check, atomic `index.json` writes) so truncated/corrupted downloads are never marked complete or given fake green checkmarks.
+  - Indexed `songIds`, normalized title, and normalized artist in `DiskCacheEntry` (`findCompletedCache`) and persisted resolved `yt:<videoId>` back to the catalog so Spotify-imported tracks play 100% offline in Airplane Mode without turning `"Unavailable"`.
+  - Added startup cache reconciliation (`reconcile_downloaded_ids`) against real disk contents, eliminated contradictory `"Unavailable"` + `"Semua lagu tersimpan offline"` banners, enabled retrying failed tracks, and separated high-priority playback (`playDlPool`) from yielding background downloads (`bgDlPool`) so songs play immediately even while large playlists are downloading.
+- **Full-Color Spotify Wrapped-Style Recap (9 Slides) & Daily History (`/history`)**:
+  - Upgraded Recap Story to 9 vibrant full-color slides (opening, total minutes + MoM, #1 song with tilted artwork & Play CTA, Top 5 songs, #1 artist + 2–5, listener persona, favorite hour, new artists, shareable poster) paired with color-matched Dashboard hero cards and Wrapped seasonal banner (Dec 1 – Jan 15).
+  - Added per-day listening history (`MonthBucket.daily_songs`, retained ~4 months) and `/history` screen grouped by date & album, accessible from Library and Recap Dashboard.
+- **3 Dedicated Android Home Screen Widgets (`2×2`, `3×2`, `4×2`)**:
+  - Separate `2×2` (cover + prev/play/next on blurred album background), `3×2` (with live `Chronometer` progress & elapsed time), and `4×2` (with `"SEDANG DIPUTAR"`, duration, and Like toggle) widgets.
+- **Auto Update Popup, Toggle Contrast & Floating Window Playback Fix**:
+  - Automatically presents the redesigned Update popup once per new release (`mp.update_prompted`), fixed toggle thumb/track visibility in dark theme, and added missing `configChanges` (`smallestScreenSize`, etc.) in `AndroidManifest.xml` so expanding from Android floating/pop-up window to full screen no longer restarts the active song.
+
+### Build
+- Standalone signed Android `arm64-v8a` APK (`versionCode=1020101`, `8.9 MB`, `v1+v2+v3` signed, 84/84 Rust unit tests passing).
+
 ## [v1.2.0] - 2026-11-30
 
 ### Added & Overhauled

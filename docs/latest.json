@@ -1,11 +1,11 @@
 {
-    "tag": "v1.2.0",
-    "build": 1020001,
-    "title": "Music Player v1.2.0",
-    "notes": "Smart Taste Engine membaca selera harian dan memisahkan genre asli (Religi & Sholawat, Indie, K-Pop, Pop, R&B) sehingga mix tidak lagi kecampur\nDaily Mix 1–4, Mix Artis, Daylist, Mix Pilihan & Jelajahi Genre kini otomatis diperkaya lagu online sesuai seleramu\nDashboard Statistik & Recap baru ala Spotify dengan DNA Musik, streak harian, grafik aktivitas, Top 10 lagu & artis, plus 1-ketuk simpan jadi playlist\nPerbaikan besar performa (hilangkan lag simpan tiap 1 detik), tombol Previous di Smart Radio, tombol Download di Player, dan bug navigasi artis/playlist",
-    "download_url": "https://github.com/h3rwthme/Music-/releases/download/v1.2.0/music-player.apk",
-    "page_url": "https://github.com/h3rwthme/Music-/releases/tag/v1.2.0",
-    "size_bytes": 9318154,
-    "sha256": "8c949f09533391df75d3e7f546605d08f4d73886193e818f0a162b973b8541c2",
-    "published_at": "2026-11-30T15:23:17Z"
+    "tag": "v1.2.1",
+    "build": 1020101,
+    "title": "Music Player v1.2.1",
+    "notes": "Perbaikan penuh mesin Download & Offline: verifikasi file audio lengkap, lagu import Spotify bisa diputar 100% offline, sinkronisasi centang nyata, dan pemutaran tetap lancar saat playlist sedang diunduh\nRecap 9 slide penuh warna ala Spotify Wrapped + Dashboard berwarna + halaman Riwayat Harian per tanggal & album\nWidget Android baru 3 ukuran (2×2, 3×2, 4×2) dengan latar blur album & progress hidup\nPopup pembaruan otomatis sekali per rilis, perbaikan warna tombol toggle, dan lagu tidak ulang dari awal saat keluar dari mode floating window",
+    "download_url": "https://github.com/h3rwthme/Music-/releases/download/v1.2.1/music-player.apk",
+    "page_url": "https://github.com/h3rwthme/Music-/releases/tag/v1.2.1",
+    "size_bytes": 9375811,
+    "sha256": "b4d1e7f8f44db1f26b1a80e15d6cd172c1578d152950e3cafd86f4dc61e22d0c",
+    "published_at": "2026-12-01T15:06:32Z"
 }
