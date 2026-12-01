@@ -1,11 +1,11 @@
 {
     "tag": "v1.2.2",
-    "build": 1020201,
+    "build": 1020202,
     "title": "Music Player v1.2.2",
-    "notes": "Tombol langsung Bagikan ke Instagram Story (1 ketuk) dengan 5 pilihan tema kartu (Album, Onyx, Sunset, Aurora, Kertas)\nShare lagu langsung dari layar Pemutar (HP & desktop) dan menu titik tiga\nTombol Share khusus di layar Lirik: pilih otomatis baris aktif atau ketuk hingga 5 baris lirik lalu kirim langsung ke IG Story atau salin kutipan\nShare Playlist & Album ke IG Story dengan kolase cover 2×2 + daftar lagu, serta fitur Bagikan Playlist & Salin Kode (MPPL1) yang bisa langsung di-import teman di Library → Import playlist",
+    "notes": "Kartu Bagikan 9:16 untuk Lagu, Lirik, Playlist, & Album dengan 5 tema warna (Album, Onyx, Limau, Kobalt, Kertas) dan tata letak sheet Bagikan lebih rapi\nShare lagu langsung dari layar Pemutar (HP & desktop) dan menu titik tiga\nTombol Share khusus di layar Lirik: pilih otomatis baris aktif atau ketuk hingga 5 baris lirik lalu bagikan ke IG Story, WA, Telegram, atau salin kutipan\nShare Playlist & Album dengan kolase cover 2×2 + daftar lagu, serta fitur Bagikan Playlist & Salin Kode (MPPL1) yang bisa langsung di-import teman di Library → Import playlist\nPerbaikan cache pembaruan APK agar update patch di versi yang sama selalu memasang build terbaru",
     "download_url": "https://github.com/h3rwthme/Music-/releases/download/v1.2.2/music-player.apk",
     "page_url": "https://github.com/h3rwthme/Music-/releases/tag/v1.2.2",
     "size_bytes": 9429238,
-    "sha256": "45babaccec9e2cfab03ccc64721c1177862c45b2f513b24d7f8ced5b493a3ef7",
-    "published_at": "2026-12-01T16:12:31Z"
+    "sha256": "53fb961acddafcc4f0562c32edc542a0044a28297833b3dff962545294036d1d",
+    "published_at": "2026-12-01T16:39:01Z"
 }

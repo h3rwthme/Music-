@@ -5,9 +5,8 @@ All notable releases of **Music Player** are documented here.
 ## [v1.2.2] - 2026-12-01
 
 ### Added & Upgraded
-- **1-Tap Direct Instagram Story Share + 5 Card Themes (`android/UiExtras.kt`, `android/AndroidManifest.xml`, `assets/js/share_card.js`, `src/components/share_sheet.rs`)**:
-  - Added native Android `com.instagram.share.ADD_TO_STORY` intent (`ShareBridge.shareToInstagramStory`) with Android 11+ `<queries>` package visibility and automatic fallback to system share sheet when Instagram isn't installed.
-  - Added 5 live-previewed 9:16 Story card themes (**Album**, **Onyx**, **Sunset**, **Aurora**, **Kertas**) and redesigned floating glass card frames for songs, lyrics, and playlists.
+- **Redesigned Share Sheet Layout & 5 Story Card Themes (`android/UiExtras.kt`, `android/AndroidManifest.xml`, `assets/js/share_card.js`, `src/components/share_sheet.rs`, `assets/main.css`)**:
+  - Unified the Share Sheet around one clean accent-colored **Bagikan** button (Android share sheet for Instagram Story, WhatsApp, Telegram, X, etc.), **Simpan gambar**, and 5 live-previewed 9:16 Story card themes (**Album**, **Onyx**, **Limau**, **Kobalt**, **Kertas**), plus fixed same-version APK update cache keying (`release_key()` in `src/components/update_notice.rs`).
 - **Share Song Directly from Player (`src/pages/player.rs`)**:
   - Added 1-tap Share buttons right on the Mobile Player header (replacing the placeholder Cast button) and Desktop/Tablet `PlayerPage` header, plus quick text/link sharing and copy.
 - **Visible Share Button & 5-Line Quote Picker on Lyrics (`src/pages/lyrics.rs`, `src/components/lyrics/lyrics_view.rs`)**:
@@ -17,7 +16,7 @@ All notable releases of **Music Player** are documented here.
   - Added **Bagikan Playlist** & **Salin Kode** (`MPPL1:<base64url>` embedded inside a readable tracklist message) and native support in **Library → Import playlist** to paste and instantly recreate shared Music Player playlists.
 
 ### Build
-- Standalone signed Android `arm64-v8a` APK (`versionCode=1020201`, `9.0 MB`, `v1+v2+v3` signed, 87/87 Rust unit tests passing).
+- Standalone signed Android `arm64-v8a` APK (`versionCode=1020202`, `9.0 MB`, `v1+v2+v3` signed, 87/87 Rust unit tests passing).
 
 ## [v1.2.1] - 2026-12-01
 
