@@ -10,7 +10,7 @@
     <img src="https://img.shields.io/badge/Rust-2024-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
     <img src="https://img.shields.io/badge/Dioxus-0.7-2563eb?style=for-the-badge" alt="Dioxus 0.7" />
     <img src="https://img.shields.io/badge/Android-7.0%2B%20(arm64)-3ddc84?style=for-the-badge&logo=android&logoColor=black" alt="Android arm64" />
-    <img src="https://img.shields.io/badge/APK%20Size-~8.6%20MB-18181b?style=for-the-badge" alt="APK Size" />
+    <img src="https://img.shields.io/badge/APK%20Size-~9.2%20MB-18181b?style=for-the-badge" alt="APK Size" />
   </p>
 
   <p>
@@ -70,7 +70,9 @@
 
 ## Key Features
 
-- **Single-Tone Onyx Theme** — One consistent neutral black & white palette across the app and widget, with a lightweight blurred cover backdrop on the player.
+- **Single-Tone Onyx Monochrome UI (v1.3.0)** — Redesigned across Mobile, Tablet (11"–13"), and Web with a crisp monochrome white-on-Onyx aesthetic, full-length wavy seek bar (`0% → 100%`), flat Spotify-style bottom navbar, clean user-only Library (`Playlist | Album | Podcast | Unduhan`), Onyx Editorial Recap, and dedicated **Tentang Aplikasi** screen.
+- **Full Podcast Directory & Isolated Playback** — Browse hundreds of thousands of Indonesian & global podcasts across 8 categories + instant show/episode search and direct RSS `.mp3/.m4a` streaming, `-15s / +30s` skip, `1.0×–2.0×` native playback speed, auto-resume, and 100% isolation from music radio/mixes/Recap.
+- **HD Anti-Blur IG Story & WhatsApp Status Share Cards** — Auto-upgrades cover art to 1200px, samples actual album pixels for adaptive card color (monochrome covers stay sleek charcoal-ash), exports supersampled exact `1080×1920` HD JPEG with anti-banding dither for Instagram & WhatsApp, plus 2K PNG lossless save to Gallery.
 - **Smart Radio Universal & Poweramp-Style 15-Band Native Equalizer** — Deterministic, unit-tested queue planner (`smart_queue`) with skip-aware learning and Spotify-style playlist recommendations + Refresh — paired with a **15-band (`31 Hz–16 kHz`) native Android `DynamicsProcessing` Equalizer**, Preamp, Tone Bass/Treble, and anti-clipping Limiter.
 - **Display Modes (`Maksimal / Seimbang / Hemat baterai`), Orbit 3D, Recap & Auto-Updater** — Dedicated `Hemat baterai` zero-blur performance mode for older Android devices, 3D Orbit cover ring, true random Shuffle from track #1, newest-first Artist discography, and in-app auto-download updates.
 - **Resilient Offline Disk Cache** — Chunked HTTP Range (`206 Partial Content`) disk cache keeps scrubbing responsive on flaky networks and allows pinned tracks to play completely offline without mid-track stalls.

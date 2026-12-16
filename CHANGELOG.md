@@ -2,6 +2,26 @@
 
 All notable releases of **Music Player** are documented here.
 
+## [v1.3.0] - 2026-12-17
+
+### Added & Redesigned
+- **Full Onyx Monochrome 1:1 UI Overhaul (Mobile, Tablet 11"–13", & Web)**:
+  - Pure monochrome white-on-Onyx design language (`0%` green accent), full-length wavy seek bar (`0% → 100%`) across all players, flat rigid Spotify-style bottom navbar (`Home | Eksplore | Library | Pengaturan`), transparent Mini Player sides, and `30px` lifted `PlayerBar` on Tablets.
+  - Preserved signature **Avatar + Dynamic Time Greeting + Username** & **Wrapped** banner at the top of Home alongside the pure white 5-bar brand logo, custom Obsidian Liked Songs cover, and branded Daily Mix / Top Mixes covers.
+  - Clean user-only **Koleksi Kamu** (`Playlist | Album | Podcast | Unduhan`) without random artists or auto-mix clutter, bottom **Penyimpanan Offline** card with *Mode Offline Saja (hemat kuota)*, **Onyx Editorial Recap** card, compact menu **Pengaturan** (`Audio & Suara → Equalizer ›`, `Aplikasi → Tentang Aplikasi ›`), dedicated **Tentang Aplikasi** page, and Pop-up Banner Update.
+- **Full Podcast Directory & Isolated Playback (`android/MainActivity.kt`, `src/services/podcast.rs`, `src/pages/podcast.rs`)**:
+  - Browse Indonesian & global podcasts across 8 categories (**Populer ID, Horor & Alur Cerita, Komedi, Obrolan & Cerita, Pengembangan Diri, Edukasi & Bisnis, Kriminal & Misteri, Global Populer**) + instant Show & Episode search and direct RSS `.mp3/.m4a` streaming.
+  - Dedicated `-15 dtk / +30 dtk` skip, native `1.0×–2.0×` playback speed (`MediaPlayer.playbackParams`), auto-resume per episode, and 100% isolation (`pod:` prefix) so podcasts never mix into Music Smart Radio, Autoplay, Daily Mix, or Recap Top Songs.
+- **HD Anti-Blur IG Story & WhatsApp Status Share Cards (`assets/js/share_card.js`, `android/UiExtras.kt`, `src/components/share_sheet.rs`)**:
+  - Real pixel color sampling from actual album cover art (monochrome covers stay sleek charcoal-ash `#232326`), auto-upgrade cover art to `1200px`, 1.5× supersampling downsampled to exact native `1080×1920` JPEG 95% with anti-banding dither (prevents Instagram/WhatsApp quality crushing), direct Instagram Story & WhatsApp sharing in a sleek 2-row dock (`Kotak` / `Polos`), plus `2K` (`1440×2560`) lossless PNG save to Gallery.
+
+### Fixed
+- **Auto Download OFF Storage Leak**: Defaulted auto-offline to `false`, switched non-auto streaming to ephemeral `cacheDir/stream_tmp` (max 2 files, auto-pruned, 0 MB permanent storage), and skipped background preloads when Auto Download is disabled.
+- **Mid-Song Skips, Random Playback Stops & Airplane Mode → Data Restart**: Added `loadAudioWithDuration` / `mpExpectedDurMs` guard against premature EOF/crossfade on growing streams, fixed `.part → .m4a` rename race, added 5× retry + 11s buffer stall watchdog, replaced WebView `online` reload with native `ConnectivityManager.NetworkCallback` that never interrupts offline playback, and added automatic WebView cache + legacy auto-cache cleanup on APK upgrade (`schema_version = 130`).
+
+### Build
+- Standalone signed Android `arm64-v8a` APK (`versionCode=1030001`, `9.2 MB`, `v1+v2+v3` signed, 94/94 Rust unit tests passing).
+
 ## [v1.2.3] - 2026-12-02
 
 ### Added & Upgraded
