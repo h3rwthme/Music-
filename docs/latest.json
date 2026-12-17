@@ -1,11 +1,11 @@
 {
     "tag": "v1.3.1",
-    "build": 1030103,
+    "build": 1030104,
     "title": "Music Player v1.3.1",
-    "notes": "Fix chip periode di Profil & Recap (Desember 2026 / November 2026 / Semua waktu) agar rapi satu baris & tidak terpotong\nFix halaman Unduhan: chip Semua/Lagu/Playlist turun aman di bawah kamera punch-hole & daftar bawah tidak ketutup Mini Player\nKunci zoom layar di Android (anti pinch-zoom & double-tap zoom agar terasa murni aplikasi native)\nTermasuk seluruh perbaikan v1.3.1: Full-Screen punch-hole, Eksplore, Sedang Diputar Mobile/Mode Hemat, & salam Beranda real-time",
+    "notes": "Tombol Polos/Kotak di Bagikan sekarang tampil teks bersih tanpa ikon bintang\nFix bulatan toggle Mode Offline Saja di halaman Unduhan\nHapus menu lama Animasi ganti lagu (Slide/Orbit) dari Pengaturan\nFix glitch layar & baris berkedip di Android WebView (hapus content-visibility:auto, kecilkan layer wave GPU, cegah rewrite viewport berulang)\nTermasuk semua perbaikan v1.3.1: Full-Screen punch-hole, anti-zoom native, chip Recap, & Unduhan",
     "download_url": "https://github.com/h3rwthme/Music-/releases/download/v1.3.1/music-player.apk",
     "page_url": "https://github.com/h3rwthme/Music-/releases/tag/v1.3.1",
-    "size_bytes": 9746421,
-    "sha256": "bf1309b8489b98ebebd078348c7724bbe4169cfe2a75ab40fea58a99478521ac",
-    "published_at": "2026-12-17T06:52:54Z"
+    "size_bytes": 9742328,
+    "sha256": "f066759ac873d0aab4ae61419661b7045b66f78aaf48a980b4cffd67e6ecf86b",
+    "published_at": "2026-12-17T07:20:38Z"
 }
