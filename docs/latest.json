@@ -1,11 +1,11 @@
 {
     "tag": "v1.3.1",
-    "build": 1030101,
+    "build": 1030102,
     "title": "Music Player v1.3.1",
-    "notes": "Android Full-Screen Edge-to-Edge tembus kamera punch-hole & jarak aman gesture bar\nPerbaikan Sedang Diputar Mobile: logo nempel tepat di atas cover, lebar cover sejajar penuh, judul panjang tidak kepotong kasar, & indikator Offline jelas\nFix Mode Hemat Baterai: latar tetap berwarna lembut mengikuti album, tanpa kotak aneh di belakang kontrol, & pemisah Mini Player rapi\nFix Beranda: salam waktu real-time akurat ikut jam lokal HP & cover Quick Grid Mix selalu sinkron dengan lagu terakhir",
+    "notes": "Fix penuh Full-Screen tembus kamera punch-hole (satukan Immersive UiExtras + MainActivity, hilangkan strip gelap atas & padding dobel)\nFix judul Eksplore yang terpotong di atas (hapus bayangan sticky search yang menimpa header)\nPerbaikan Sedang Diputar Mobile & Mode Hemat Baterai: logo nempel tepat di atas cover, lebar cover sejajar penuh, judul panjang rapi, & latar berwarna lembut\nFix Beranda: salam waktu real-time ikut jam lokal HP & cover Quick Grid Mix sinkron",
     "download_url": "https://github.com/h3rwthme/Music-/releases/download/v1.3.1/music-player.apk",
     "page_url": "https://github.com/h3rwthme/Music-/releases/tag/v1.3.1",
     "size_bytes": 9746424,
-    "sha256": "0bff11ee264cca09b7c1970dcc8dd4730aa8471997171ac7e0870427c6434438",
-    "published_at": "2026-12-17T06:01:00Z"
+    "sha256": "d14207b3cb6a9a447712007c249360ecd9b3aefd9ae4f908b90af20a79704b73",
+    "published_at": "2026-12-17T06:22:00Z"
 }
