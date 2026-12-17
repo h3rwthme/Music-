@@ -1,11 +1,11 @@
 {
     "tag": "v1.3.0",
-    "build": 1030001,
+    "build": 1030002,
     "title": "Music Player v1.3.0",
-    "notes": "Desain ulang Onyx Monokrom 1:1 (HP, Tablet & Web): seek bar gelombang penuh, navbar kaku ala Spotify, Koleksi Kamu bersih, Onyx Recap, & halaman Tentang Aplikasi\nFitur Podcast Indonesia & Global terisolasi penuh dari musik: 8 kategori populer, pencarian acara & episode, kontrol -15/+30 dtk, kecepatan 1x-2x, & auto-resume\nKartu Share IG Story & Status WA HD anti-burik: warna otomatis ikut piksel cover album asli, cover auto-upgrade 1200px, mode Kotak/Polos, & share langsung ke IG/WA\nFix stabilitas audio & penyimpanan: Auto Download OFF tidak lagi menuh-menuhin storage, anti mati/skip tengah lagu, & aman saat Airplane Mode pindah ke Data",
+    "notes": "Tampilan baru 1:1 Figma di Desktop, Tablet (termasuk Lenovo Y700 Gen 4 kini ikut gaya Desktop) & HP: Sedang Diputar, Riwayat Dengar, Profil & Recap, Unduhan, dan Playlist baru/Edit detail/Impor playlist\nFoto profil otomatis memakai huruf pertama namamu, Equalizer serba putih lebih rapi, dan 12 artwork genre baru di halaman Jelajahi\nShare IG Story & Status WA: tambah warna Putih, deretan warna bisa digeser, dan layout pilih lirik di HP diperbaiki\nTombol Back/Forward di Top Bar web, ikon Koleksi Kamu penuh di sidebar, dan Daylist dihapus dari Jelajahi",
     "download_url": "https://github.com/h3rwthme/Music-/releases/download/v1.3.0/music-player.apk",
     "page_url": "https://github.com/h3rwthme/Music-/releases/tag/v1.3.0",
-    "size_bytes": 9630543,
-    "sha256": "208d9514a610f63fe31a4e8af762de886f5aa3302dd1c1df2f362187c9474ea9",
-    "published_at": "2026-12-16T23:25:11Z"
+    "size_bytes": 9746424,
+    "sha256": "2d28b929b4c33042ac008d165268d58f422511c09b4bc1fd6451c0a9fdaf394b",
+    "published_at": "2026-12-17T03:50:00Z"
 }
