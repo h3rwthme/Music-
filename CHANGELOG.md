@@ -2,6 +2,14 @@
 
 All notable releases of **Music Player** are documented here.
 
+## [v1.3.1] - 2026-12-17
+
+### Added & Fixed
+- **Android Full-Screen Edge-to-Edge & Display Cutout (`android/MainActivity.kt`)**: Enabled transparent status/navigation bars and `LAYOUT_IN_DISPLAY_CUTOUT_MODE_SHORT_EDGES` with live `WindowInsets` injection into `--safe-top` / `--safe-bottom`, eliminating the dark cutout strip behind punch-hole cameras and keeping bottom controls clear of Android gesture bars.
+- **Sedang Diputar · Mobile & Mode Hemat Baterai (`src/pages/player.rs`, `assets/main.css`)**: Anchored the brand logo right above the album cover, aligned cover width edge-to-edge with title and seek bar, added clean right-edge fade & ellipsis for long titles, replaced ambiguous standalone checkmark with clear `Offline` pill indicator, made top eyebrow dynamic, and fixed Lite battery-saver mode (removed stray dark `.player-card` box and added lightweight `--dominant` radial backdrop tint).
+- **Beranda Mobile & All-Tablet Desktop Mode (`src/pages/home.rs`, `src/state/insights.rs`, `assets/js/perf_mode.js`)**: Synced real-time device hour for accurate time greetings, matched Quick Grid Mix cover to the latest played track, added clear Lite-mode Mini Player separation, and extended full Desktop layout to all tablets (`>= 600px` wide / `>= 1000px` 3-column, including Lenovo Legion Tab Y700 Gen 4 portrait & landscape).
+- **Build**: Standalone signed Android `arm64-v8a` APK (`versionCode=1030101`, `9.3 MB`, `v1+v2+v3` signed).
+
 ## [v1.3.0] - 2026-12-17
 
 ### Added & Redesigned

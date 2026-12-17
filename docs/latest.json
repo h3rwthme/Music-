@@ -1,11 +1,11 @@
 {
-    "tag": "v1.3.0",
-    "build": 1030002,
-    "title": "Music Player v1.3.0",
-    "notes": "Tampilan baru 1:1 Figma di Desktop, Tablet (termasuk Lenovo Y700 Gen 4 kini ikut gaya Desktop) & HP: Sedang Diputar, Riwayat Dengar, Profil & Recap, Unduhan, dan Playlist baru/Edit detail/Impor playlist\nFoto profil otomatis memakai huruf pertama namamu, Equalizer serba putih lebih rapi, dan 12 artwork genre baru di halaman Jelajahi\nShare IG Story & Status WA: tambah warna Putih, deretan warna bisa digeser, dan layout pilih lirik di HP diperbaiki\nTombol Back/Forward di Top Bar web, ikon Koleksi Kamu penuh di sidebar, dan Daylist dihapus dari Jelajahi",
-    "download_url": "https://github.com/h3rwthme/Music-/releases/download/v1.3.0/music-player.apk",
-    "page_url": "https://github.com/h3rwthme/Music-/releases/tag/v1.3.0",
+    "tag": "v1.3.1",
+    "build": 1030101,
+    "title": "Music Player v1.3.1",
+    "notes": "Android Full-Screen Edge-to-Edge tembus kamera punch-hole & jarak aman gesture bar\nPerbaikan Sedang Diputar Mobile: logo nempel tepat di atas cover, lebar cover sejajar penuh, judul panjang tidak kepotong kasar, & indikator Offline jelas\nFix Mode Hemat Baterai: latar tetap berwarna lembut mengikuti album, tanpa kotak aneh di belakang kontrol, & pemisah Mini Player rapi\nFix Beranda: salam waktu real-time akurat ikut jam lokal HP & cover Quick Grid Mix selalu sinkron dengan lagu terakhir",
+    "download_url": "https://github.com/h3rwthme/Music-/releases/download/v1.3.1/music-player.apk",
+    "page_url": "https://github.com/h3rwthme/Music-/releases/tag/v1.3.1",
     "size_bytes": 9746424,
-    "sha256": "2d28b929b4c33042ac008d165268d58f422511c09b4bc1fd6451c0a9fdaf394b",
-    "published_at": "2026-12-17T03:50:00Z"
+    "sha256": "0bff11ee264cca09b7c1970dcc8dd4730aa8471997171ac7e0870427c6434438",
+    "published_at": "2026-12-17T06:01:00Z"
 }
