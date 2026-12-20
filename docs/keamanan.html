@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="color-scheme" content="dark" />
   <meta name="theme-color" content="#0a0a0b" />
-  <meta name="description" content="Hasil scan VirusTotal, izin aplikasi, dan SHA-256 APK Music Player." />
+  <meta name="description" content="Hasil scan VirusTotal, izin aplikasi, dan verifikasi SHA-256 Music Player untuk Android APK, iOS/iPadOS IPA, dan macOS DMG." />
   <title>Keamanan Music Player</title>
   <link rel="icon" type="image/svg+xml" href="img/icon.svg" />
-  <link rel="stylesheet" href="style.css?v=5" />
+  <link rel="stylesheet" href="style.css?v=6" />
   <script>document.documentElement.classList.add("js");</script>
-  <script type="speculationrules">{"prerender":[{"source":"list","urls":["index.html","cara-install.html","fitur.html"],"eagerness":"moderate"}]}</script>
+  <script type="speculationrules">{"prerender":[{"source":"list","urls":["index.html","cara-install.html","cara-install-ios.html","fitur.html"],"eagerness":"moderate"}]}</script>
 </head>
 <body>
   <header class="topnav" id="topnav">
@@ -21,7 +21,8 @@
       </a>
       <div class="topnav__links" id="nav-menu">
         <a href="index.html">Beranda</a>
-        <a href="cara-install.html">Cara Install</a>
+        <a href="cara-install.html">Install Android</a>
+        <a href="cara-install-ios.html">Install iPhone &amp; Mac</a>
         <a href="keamanan.html" aria-current="page">Keamanan</a>
         <a href="fitur.html">Fitur</a>
       </div>
@@ -45,11 +46,25 @@
         <span class="tag tag--ok">0 / 67 deteksi</span>
       </div>
       <a class="figure" id="vt-proof-link" href="https://www.virustotal.com/gui/file/969f0d89d2f17d3eb24546161322ad197931de9903fc2e98cf31071f7d5d6b46" target="_blank" rel="noopener"><img src="img/virustotal.webp" width="1024" height="576" alt="Hasil VirusTotal: 0 dari 67 antivirus mendeteksi ancaman" decoding="async" loading="lazy" /></a>
-      <div class="hash-bar">
-        <div><span>SHA-256 (<span id="hash-ver">v1.3.1</span>): </span><code id="apk-sha256">f066759ac873d0aab4ae61419661b7045b66f78aaf48a980b4cffd67e6ecf86b</code></div>
-        <div class="hash-bar__actions">
-          <button type="button" class="chip-btn" id="copy-sha256">Salin</button>
-          <a class="chip-btn" id="vt-btn-link" href="https://www.virustotal.com/gui/file/f066759ac873d0aab4ae61419661b7045b66f78aaf48a980b4cffd67e6ecf86b" target="_blank" rel="noopener">Buka VirusTotal</a>
+      <div class="hash-stack">
+        <div class="hash-bar">
+          <div><span>Android APK SHA-256 (<span id="hash-ver">v1.3.1</span>): </span><code id="apk-sha256">f066759ac873d0aab4ae61419661b7045b66f78aaf48a980b4cffd67e6ecf86b</code></div>
+          <div class="hash-bar__actions">
+            <button type="button" class="chip-btn" id="copy-sha256">Salin</button>
+            <a class="chip-btn" id="vt-btn-link" href="https://www.virustotal.com/gui/file/f066759ac873d0aab4ae61419661b7045b66f78aaf48a980b4cffd67e6ecf86b" target="_blank" rel="noopener">Buka VirusTotal</a>
+          </div>
+        </div>
+        <div class="hash-bar">
+          <div><span>iPhone &amp; iPad IPA SHA-256 (<span id="hash-ver-ios">v1.3.1</span>): </span><code id="ios-sha256">239de4b0fdb805b309d93a901317be5f8c42024cfc7d9ad0d77bdbb09e61204d</code></div>
+          <div class="hash-bar__actions">
+            <button type="button" class="chip-btn" data-copy-target="ios-sha256">Salin</button>
+          </div>
+        </div>
+        <div class="hash-bar">
+          <div><span>macOS DMG SHA-256 (<span id="hash-ver-mac">v1.3.1</span>): </span><code id="macos-sha256">21037249193f95537f1154293ae3be1cb9c475e7b9708031962fcd86e5c291ee</code></div>
+          <div class="hash-bar__actions">
+            <button type="button" class="chip-btn" data-copy-target="macos-sha256">Salin</button>
+          </div>
         </div>
       </div>
     </section>
@@ -65,8 +80,9 @@
     <div class="cta-bar reveal">
       <div><strong>Sudah yakin?</strong><p class="lead" style="margin:2px 0 0">Pasang dalam 3 langkah.</p></div>
       <div class="actions">
-        <a class="btn btn-secondary" href="cara-install.html">Cara install</a>
-        <a class="btn btn-primary" href="https://github.com/h3rwthme/Music-/releases/latest/download/music-player.apk"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Unduh APK</a>
+        <a class="btn btn-secondary" href="cara-install.html">Panduan Android</a>
+        <a class="btn btn-secondary" href="cara-install-ios.html">Panduan iPhone &amp; Mac</a>
+        <a class="btn btn-primary" href="index.html#unduh"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Unduh</a>
       </div>
     </div>
 
@@ -74,6 +90,6 @@
       Dibuat oleh <a href="https://github.com/h3rwthme">@h3rwthme</a> · <a href="https://github.com/h3rwthme/Music-/releases">Semua rilis</a>
     </footer>
   </main>
-  <script src="site.js?v=5" defer></script>
+  <script src="site.js?v=6" defer></script>
 </body>
 </html>

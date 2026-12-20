@@ -2,10 +2,16 @@
     "tag": "v1.3.1",
     "build": 1030104,
     "title": "Music Player v1.3.1",
-    "notes": "Tombol Polos/Kotak di Bagikan sekarang tampil teks bersih tanpa ikon bintang\nFix bulatan toggle Mode Offline Saja di halaman Unduhan\nHapus menu lama Animasi ganti lagu (Slide/Orbit) dari Pengaturan\nFix glitch layar & baris berkedip di Android WebView (hapus content-visibility:auto, kecilkan layer wave GPU, cegah rewrite viewport berulang)\nTermasuk semua perbaikan v1.3.1: Full-Screen punch-hole, anti-zoom native, chip Recap, & Unduhan",
+    "notes": "Rilis resmi Apple: iPhone & iPad (.ipa) dengan engine AVPlayer native, Lock Screen / Dynamic Island / AirPods, & background playback anti-mati saat layar terkunci\niPadOS 27 full-screen Desktop layout (termasuk Split View & Stage Manager) + macOS Apple Silicon (.dmg) 100% standalone dengan Equalizer 15-band WebAudio\nStreaming anti-throttle hingga 10x lebih cepat (buffering instan) + perbaikan durasi fMP4 & banner album penuh tanpa celah sisi kanan\nAndroid v1.3.1: Full-Screen punch-hole, anti-glitch WebView, Bagikan Lirik bersih, & kontrol penyimpanan offline",
     "download_url": "https://github.com/h3rwthme/Music-/releases/download/v1.3.1/music-player.apk",
     "page_url": "https://github.com/h3rwthme/Music-/releases/tag/v1.3.1",
     "size_bytes": 9742328,
     "sha256": "f066759ac873d0aab4ae61419661b7045b66f78aaf48a980b4cffd67e6ecf86b",
-    "published_at": "2026-12-17T07:20:38Z"
+    "ios_download_url": "https://github.com/h3rwthme/Music-/releases/download/v1.3.1/music-player-ios.ipa",
+    "ios_size_bytes": 5951247,
+    "ios_sha256": "239de4b0fdb805b309d93a901317be5f8c42024cfc7d9ad0d77bdbb09e61204d",
+    "macos_download_url": "https://github.com/h3rwthme/Music-/releases/download/v1.3.1/music-player-macos.dmg",
+    "macos_size_bytes": 6862477,
+    "macos_sha256": "21037249193f95537f1154293ae3be1cb9c475e7b9708031962fcd86e5c291ee",
+    "published_at": "2026-12-20T15:20:00Z"
 }

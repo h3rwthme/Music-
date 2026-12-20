@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/icon.svg" alt="Music Player Logo" width="88" height="88" />
   <h1>Music Player</h1>
-  <p><strong>A lightweight Android music player with a clean single-tone Onyx theme, built with Rust, Dioxus 0.7, and native Kotlin audio services.</strong></p>
+  <p><strong>A lightweight cross-platform music &amp; podcast player for Android, iPhone, iPad, and macOS with a clean single-tone Onyx theme, built with Rust, Dioxus 0.7, and native platform audio engines.</strong></p>
 
   <p>
     <a href="https://github.com/h3rwthme/Music-/releases/latest">
@@ -10,23 +10,29 @@
     <img src="https://img.shields.io/badge/Rust-2024-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
     <img src="https://img.shields.io/badge/Dioxus-0.7-2563eb?style=for-the-badge" alt="Dioxus 0.7" />
     <img src="https://img.shields.io/badge/Android-7.0%2B%20(arm64)-3ddc84?style=for-the-badge&logo=android&logoColor=black" alt="Android arm64" />
-    <img src="https://img.shields.io/badge/APK%20Size-~9.2%20MB-18181b?style=for-the-badge" alt="APK Size" />
+    <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-15%E2%80%9327%20(.ipa)-18181b?style=for-the-badge&logo=apple&logoColor=white" alt="iOS iPadOS IPA" />
+    <img src="https://img.shields.io/badge/macOS-Apple%20Silicon%20(.dmg)-18181b?style=for-the-badge&logo=apple&logoColor=white" alt="macOS DMG" />
   </p>
 
   <p>
     <a href="https://github.com/h3rwthme/Music-/releases/latest/download/music-player.apk">
-      <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20Latest%20APK-Direct%20Install-1db954?style=for-the-badge" alt="Download Latest APK" />
+      <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Android%20APK-9.3%20MB-1db954?style=for-the-badge" alt="Download Android APK" />
     </a>
     &nbsp;
-    <a href="https://github.com/h3rwthme/Music-/releases">
-      <img src="https://img.shields.io/badge/All%20Releases-Archive-27272a?style=for-the-badge" alt="All Releases" />
+    <a href="https://github.com/h3rwthme/Music-/releases/latest/download/music-player-ios.ipa">
+      <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20iPhone%20%26%20iPad%20IPA-5.7%20MB-f4f4f5?style=for-the-badge&logo=apple&logoColor=black" alt="Download iOS IPA" />
+    </a>
+    &nbsp;
+    <a href="https://github.com/h3rwthme/Music-/releases/latest/download/music-player-macos.dmg">
+      <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20macOS%20DMG-6.5%20MB-27272a?style=for-the-badge&logo=apple&logoColor=white" alt="Download macOS DMG" />
     </a>
   </p>
 
-  <sub>
-    Bookmark the direct link — it always downloads the newest release:<br/>
-    <code>https://github.com/h3rwthme/Music-/releases/latest/download/music-player.apk</code>
-  </sub>
+  <p>
+    <a href="https://h3rwthme.github.io/Music-/">Website Unduhan</a> ·
+    <a href="https://h3rwthme.github.io/Music-/cara-install-ios.html">Panduan Install iPhone, iPad (Sideloadly / AltStore) &amp; macOS</a> ·
+    <a href="https://github.com/h3rwthme/Music-/releases">Semua Rilis</a>
+  </p>
 </div>
 
 <br/>

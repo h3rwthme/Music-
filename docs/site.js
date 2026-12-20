@@ -1,5 +1,5 @@
 // Music Player — skrip bersama semua halaman situs unduhan.
-// 1) Menu hamburger (HP)  2) Info rilis dari latest.json (versi, ukuran, catatan, SHA-256).
+// 1) Menu hamburger (HP)  2) Info rilis dari latest.json (Android, iOS/iPadOS, macOS).
 (function () {
   // ---------- 1. Menu hamburger ----------
   var nav = document.getElementById("topnav");
@@ -19,14 +19,12 @@
     btn.addEventListener("click", function (e) {
       e.stopPropagation();
       setOpen(!isOpen());
-      // Fokus ke link pertama hanya kalau dibuka lewat keyboard (detail 0), bukan sentuhan/klik.
       if (isOpen() && menu && e.detail === 0) {
         var first = menu.querySelector("a");
         if (first) first.focus({ preventScroll: true });
       }
     });
   }
-  // Tutup: tap di luar menu, tap link (termasuk halaman yang sedang dibuka), Esc, scroll, layar melebar.
   document.addEventListener("click", function (e) {
     if (isOpen() && !nav.contains(e.target)) setOpen(false);
   });
@@ -51,6 +49,22 @@
     if (window.innerWidth > 720 && isOpen()) setOpen(false);
   });
 
+  // ---------- Deteksi OS untuk tombol Unduh di navbar ----------
+  var ua = navigator.userAgent || "";
+  var isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  var isMac = !isIOS && /Macintosh|Mac OS X/i.test(ua);
+  var topCta = document.querySelector(".topnav__cta");
+  if (topCta) {
+    var span = topCta.querySelector("span");
+    if (isIOS) {
+      topCta.href = "https://github.com/h3rwthme/Music-/releases/latest/download/music-player-ios.ipa";
+      if (span) span.textContent = "Unduh IPA";
+    } else if (isMac) {
+      topCta.href = "https://github.com/h3rwthme/Music-/releases/latest/download/music-player-macos.dmg";
+      if (span) span.textContent = "Unduh Mac";
+    }
+  }
+
   // ---------- Muncul halus saat di-scroll (.reveal) ----------
   var items = Array.prototype.slice.call(document.querySelectorAll(".reveal"));
   var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -60,12 +74,10 @@
     var io = new IntersectionObserver(function (entries) {
       var batch = entries.filter(function (en) { return en.isIntersecting; });
       batch.forEach(function (en, i) {
-        // Elemen yang masuk bersamaan muncul berurutan (jeda 60 ms), maksimal 300 ms.
         var el = en.target;
         var delay = Math.min(i * 60, 300);
         el.style.transitionDelay = delay + "ms";
         el.classList.add("is-in");
-        // Hapus jeda setelah muncul supaya efek hover tidak ikut tertunda.
         setTimeout(function () { el.style.transitionDelay = ""; }, delay + 550);
         io.unobserve(el);
       });
@@ -78,17 +90,24 @@
     var el = document.getElementById(id);
     if (el && value) el.textContent = value;
   }
+  function fmtMb(bytes) {
+    return bytes > 0 ? (bytes / 1048576).toFixed(1) + " MB" : "";
+  }
   fetch("latest.json?t=" + Math.floor(Date.now() / 60000))
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (j) {
       if (!j || !j.tag) return;
-      var mb = j.size_bytes > 0 ? " · " + (j.size_bytes / 1048576).toFixed(1) + " MB" : "";
-      text("release-label", j.tag + " · Android 7.0+" + mb);
+      text("release-label", j.tag + " · Android · iPhone & iPad · macOS");
       text("whats-new-tag", j.tag);
       text("hash-ver", j.tag);
+      text("hash-ver-ios", j.tag);
+      text("hash-ver-mac", j.tag);
+      if (j.size_bytes > 0) text("size-android", fmtMb(j.size_bytes));
+      if (j.ios_size_bytes > 0) text("size-ios", fmtMb(j.ios_size_bytes));
+      if (j.macos_size_bytes > 0) text("size-macos", fmtMb(j.macos_size_bytes));
       if (j.published_at) {
         var dt = new Date(j.published_at).toLocaleDateString("id-ID", { year: "numeric", month: "short", day: "numeric" });
-        text("release-date", "Diperbarui " + dt + " · install menimpa versi lama, data tetap aman");
+        text("release-date", "Diperbarui " + dt + " · gratis, tanpa iklan, tanpa akun");
       }
       var list = document.getElementById("whats-new");
       if (list && j.notes) {
@@ -110,20 +129,27 @@
           if (a) a.href = vt;
         });
       }
+      if (j.ios_sha256) text("ios-sha256", j.ios_sha256);
+      if (j.macos_sha256) text("macos-sha256", j.macos_sha256);
     })
     .catch(function () { /* offline: pakai teks bawaan halaman */ });
 
-  // ---------- Tombol salin SHA-256 (halaman Keamanan) ----------
-  var copyBtn = document.getElementById("copy-sha256");
-  if (copyBtn) {
-    copyBtn.addEventListener("click", function () {
-      var hash = (document.getElementById("apk-sha256") || {}).textContent || "";
-      hash = hash.trim();
-      if (!hash || !navigator.clipboard) return;
-      navigator.clipboard.writeText(hash).then(function () {
-        copyBtn.textContent = "Tersalin";
-        setTimeout(function () { copyBtn.textContent = "Salin"; }, 1800);
+  // ---------- Tombol salin umum ([data-copy-target] & #copy-sha256) ----------
+  function bindCopy(btnEl, targetId) {
+    if (!btnEl) return;
+    btnEl.addEventListener("click", function () {
+      var target = document.getElementById(targetId);
+      var val = ((target && target.textContent) || "").trim();
+      if (!val || !navigator.clipboard) return;
+      var orig = btnEl.textContent;
+      navigator.clipboard.writeText(val).then(function () {
+        btnEl.textContent = "Tersalin";
+        setTimeout(function () { btnEl.textContent = orig; }, 1800);
       }).catch(function () {});
     });
   }
+  bindCopy(document.getElementById("copy-sha256"), "apk-sha256");
+  Array.prototype.slice.call(document.querySelectorAll("[data-copy-target]")).forEach(function (el) {
+    bindCopy(el, el.getAttribute("data-copy-target"));
+  });
 })();
