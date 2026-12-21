@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="color-scheme" content="dark" />
   <meta name="theme-color" content="#0a0a0b" />
-  <meta name="description" content="Pemutar musik & podcast ringan untuk Android, iPhone, iPad, macOS, dan Windows PC: radio otomatis, podcast Indonesia & global, equalizer 15 band, share kartu IG/WA HD, dan import playlist." />
-  <title>Music Player — Unduh Android, iPhone, iPad, macOS &amp; Windows</title>
+  <meta name="description" content="Pemutar musik & podcast ringan untuk Android, iPhone, iPad, macOS, dan Windows. Gratis, tanpa iklan, tanpa akun." />
+  <title>Music Player — Unduh</title>
   <link rel="icon" type="image/svg+xml" href="img/icon.svg" />
-  <link rel="stylesheet" href="style.css?v=7" />
+  <link rel="stylesheet" href="style.css?v=8" />
   <script>document.documentElement.classList.add("js");</script>
   <script type="speculationrules">{"prerender":[{"source":"list","urls":["cara-install.html","cara-install-ios.html","keamanan.html","fitur.html"],"eagerness":"moderate"}]}</script>
 </head>
@@ -21,8 +21,8 @@
       </a>
       <div class="topnav__links" id="nav-menu">
         <a href="index.html" aria-current="page">Beranda</a>
-        <a href="cara-install.html">Install Android</a>
-        <a href="cara-install-ios.html">Install iPhone &amp; Mac</a>
+        <a href="cara-install.html">Android</a>
+        <a href="cara-install-ios.html">iPhone &amp; Mac</a>
         <a href="keamanan.html">Keamanan</a>
         <a href="fitur.html">Fitur</a>
       </div>
@@ -37,90 +37,106 @@
   <main class="wrap" id="main">
     <section class="hero">
       <img class="hero__logo" src="img/icon.svg" width="84" height="84" alt="Logo Music Player" fetchpriority="high" />
-      <span class="pill"><span class="dot"></span><span id="release-label">v1.3.1 · Android · iPhone &amp; iPad · macOS · Windows</span></span>
+      <span class="pill"><span class="dot"></span><span id="release-label">v1.3.1</span></span>
       <h1>Music Player</h1>
-      <p class="hero__sub">Putar musik &amp; podcast favoritmu, antrean nyambung sendiri. Ringan, tanpa iklan, tanpa akun — kini hadir di Android, iPhone, iPad, macOS, &amp; Windows PC.</p>
+      <p class="hero__sub">Musik &amp; podcast ringan. Tanpa iklan, tanpa akun.</p>
       <div class="actions">
-        <a class="btn btn-primary" href="#unduh"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Pilih Platform &amp; Unduh</a>
-        <a class="btn btn-secondary" href="cara-install-ios.html">Panduan iPhone, iPad &amp; Mac</a>
+        <a class="btn btn-primary btn-hero" id="hero-cta" href="https://github.com/h3rwthme/Music-/releases/latest/download/music-player.apk">
+          <span class="btn-os-icon" id="hero-cta-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg></span>
+          <span id="hero-cta-label">Unduh untuk Android</span>
+        </a>
+        <a class="btn btn-secondary" id="hero-alt" href="cara-install.html">Cara Install</a>
       </div>
-      <p class="hero__meta" id="release-date">Gratis · tanpa iklan · tanpa akun</p>
+      <p class="hero__meta">
+        <span id="hero-os-meta">Android 7+ · 9.4 MB</span> · <a class="hero__more-link" href="#unduh">Platform lain ↓</a>
+      </p>
       <div class="trust">
         <a href="keamanan.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>0/67 VirusTotal</a>
-        <span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>100% Standalone</span>
-        <span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Tanpa iklan &amp; akun</span>
+        <span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Standalone</span>
+        <span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Gratis</span>
       </div>
     </section>
 
-    <h2 class="section-title reveal" id="unduh">Unduh sesuai perangkatmu</h2>
+    <h2 class="section-title reveal" id="unduh">Semua platform</h2>
     <section class="platform-grid">
-      <article class="platform-card reveal">
+      <article class="platform-card reveal" data-platform="windows">
         <div class="platform-card__head">
           <div class="platform-card__title">
-            <span class="platform-card__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></span>
-            <span>Android</span>
+            <span class="platform-card__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg></span>
+            <span>Windows</span>
           </div>
-          <span class="tag" id="size-android">9.3 MB</span>
+          <div class="platform-card__tags">
+            <span class="tag tag--device" hidden>Perangkatmu</span>
+            <span class="tag" id="size-windows">4.2 MB</span>
+          </div>
         </div>
-        <p class="platform-card__meta">Android 7.0+ (arm64-v8a), HP &amp; Tablet. Equalizer 15 band native, widget layar utama, &amp; update otomatis.</p>
+        <p class="platform-card__meta">Windows 10/11 64-bit · klik 2× langsung jalan.</p>
         <div class="platform-card__actions">
-          <a class="btn btn-primary" href="https://github.com/h3rwthme/Music-/releases/latest/download/music-player.apk"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Unduh APK</a>
-          <a class="btn btn-secondary" href="cara-install.html">Panduan</a>
+          <a class="btn btn-primary" href="https://github.com/h3rwthme/Music-/releases/latest/download/music-player-setup.exe">Unduh EXE</a>
+          <a class="btn btn-secondary" href="https://github.com/h3rwthme/Music-/releases/latest/download/music-player-windows.zip">Portable ZIP</a>
         </div>
       </article>
 
-      <article class="platform-card reveal">
-        <div class="platform-card__head">
-          <div class="platform-card__title">
-            <span class="platform-card__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="3"/><path d="M10 5h4"/><path d="M12 18h.01"/></svg></span>
-            <span>iPhone &amp; iPad</span>
-          </div>
-          <span class="tag" id="size-ios">5.7 MB</span>
-        </div>
-        <p class="platform-card__meta">iOS / iPadOS 15–27 (.ipa unsigned). Audio <code>AVPlayer</code> native jalan di background &amp; Lock Screen, layout Desktop penuh di iPad. Pasang lewat Sideloadly / AltStore.</p>
-        <div class="platform-card__actions">
-          <a class="btn btn-primary" href="https://github.com/h3rwthme/Music-/releases/latest/download/music-player-ios.ipa"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Unduh IPA</a>
-          <a class="btn btn-secondary" href="cara-install-ios.html#sideloadly">Panduan</a>
-        </div>
-      </article>
-
-      <article class="platform-card reveal">
+      <article class="platform-card reveal" data-platform="macos">
         <div class="platform-card__head">
           <div class="platform-card__title">
             <span class="platform-card__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M2 20h20"/></svg></span>
             <span>macOS</span>
           </div>
-          <span class="tag" id="size-macos">6.5 MB</span>
+          <div class="platform-card__tags">
+            <span class="tag tag--device" hidden>Perangkatmu</span>
+            <span class="tag" id="size-macos">6.5 MB</span>
+          </div>
         </div>
-        <p class="platform-card__meta">Apple Silicon (M1–M4) standalone <code>.dmg</code>. Sudah membawa server musik Rust bawaan + Equalizer 15 band CoreAudio, tanpa setup tambahan.</p>
+        <p class="platform-card__meta">Apple Silicon (M1–M4) · standalone DMG.</p>
         <div class="platform-card__actions">
-          <a class="btn btn-primary" href="https://github.com/h3rwthme/Music-/releases/latest/download/music-player-macos.dmg"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Unduh DMG</a>
+          <a class="btn btn-primary" href="https://github.com/h3rwthme/Music-/releases/latest/download/music-player-macos.dmg">Unduh DMG</a>
           <a class="btn btn-secondary" href="cara-install-ios.html#macos">Panduan</a>
         </div>
       </article>
 
-      <article class="platform-card reveal">
+      <article class="platform-card reveal" data-platform="android">
         <div class="platform-card__head">
           <div class="platform-card__title">
-            <span class="platform-card__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg></span>
-            <span>Windows PC</span>
+            <span class="platform-card__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></span>
+            <span>Android</span>
           </div>
-          <span class="tag" id="size-windows">4.2 MB</span>
+          <div class="platform-card__tags">
+            <span class="tag tag--device" hidden>Perangkatmu</span>
+            <span class="tag" id="size-android">9.4 MB</span>
+          </div>
         </div>
-        <p class="platform-card__meta">Windows 10/11 64-bit <strong>100% standalone</strong>. Sudah membawa server musik &amp; cache offline Rust bawaan + Equalizer 15 band — cukup klik 2× tanpa Python.</p>
+        <p class="platform-card__meta">HP &amp; Tablet · Android 7.0+ (arm64).</p>
         <div class="platform-card__actions">
-          <a class="btn btn-primary" href="https://github.com/h3rwthme/Music-/releases/latest/download/music-player-setup.exe"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Unduh EXE</a>
-          <a class="btn btn-secondary" href="https://github.com/h3rwthme/Music-/releases/latest/download/music-player-windows.zip">Portable ZIP</a>
+          <a class="btn btn-primary" href="https://github.com/h3rwthme/Music-/releases/latest/download/music-player.apk">Unduh APK</a>
+          <a class="btn btn-secondary" href="cara-install.html">Panduan</a>
+        </div>
+      </article>
+
+      <article class="platform-card reveal" data-platform="ios">
+        <div class="platform-card__head">
+          <div class="platform-card__title">
+            <span class="platform-card__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="3"/><path d="M10 5h4"/><path d="M12 18h.01"/></svg></span>
+            <span>iPhone &amp; iPad</span>
+          </div>
+          <div class="platform-card__tags">
+            <span class="tag tag--device" hidden>Perangkatmu</span>
+            <span class="tag" id="size-ios">5.7 MB</span>
+          </div>
+        </div>
+        <p class="platform-card__meta">iOS / iPadOS 15–27 · pasang via Sideloadly.</p>
+        <div class="platform-card__actions">
+          <a class="btn btn-primary" href="https://github.com/h3rwthme/Music-/releases/latest/download/music-player-ios.ipa">Unduh IPA</a>
+          <a class="btn btn-secondary" href="cara-install-ios.html#sideloadly">Panduan</a>
         </div>
       </article>
     </section>
 
-    <h2 class="section-title reveal">Kenapa Music Player</h2>
-    <section class="features">
-      <div class="feature reveal"><span class="feature__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"/><path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"/><circle cx="12" cy="12" r="2"/><path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5"/><path d="M19.1 4.9C23 8.8 23 15.1 19.1 19"/></svg></span><h3>Radio &amp; Podcast</h3><p>Radio musik otomatis plus ribuan Podcast Indonesia &amp; global yang terpisah rapi dari musik.</p></div>
-      <div class="feature reveal"><span class="feature__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21v-7"/><path d="M4 10V3"/><path d="M12 21v-9"/><path d="M12 8V3"/><path d="M20 21v-5"/><path d="M20 12V3"/><path d="M2 14h4"/><path d="M10 8h4"/><path d="M18 16h4"/></svg></span><h3>Equalizer 15 band</h3><p>Kurva geser jari, preamp, bass &amp; treble, plus kontrol kecepatan podcast hingga 2×.</p></div>
-      <div class="feature reveal"><span class="feature__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h13"/><path d="M3 12h9"/><path d="M3 18h9"/><path d="M18 11v8"/><path d="M14 15h8"/></svg></span><h3>Import &amp; Share HD</h3><p>Impor playlist dari semua app musik &amp; bagikan kartu lirik/lagu HD ke IG Story &amp; Status WA.</p></div>
-      <div class="feature reveal"><span class="feature__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="16" height="10" rx="2"/><path d="M22 11v2"/><path d="M6 11v2"/></svg></span><h3>Stabil &amp; Hemat Ruang</h3><p>Pemutaran background &amp; offline anti-putus dengan buffering instan dan kontrol penuh penyimpanan.</p></div>
+    <section class="features" style="margin-top:20px">
+      <div class="feature reveal"><span class="feature__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"/><path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"/><circle cx="12" cy="12" r="2"/><path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5"/><path d="M19.1 4.9C23 8.8 23 15.1 19.1 19"/></svg></span><h3>Radio &amp; Podcast</h3><p>Antrean otomatis, podcast terpisah rapi.</p></div>
+      <div class="feature reveal"><span class="feature__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21v-7"/><path d="M4 10V3"/><path d="M12 21v-9"/><path d="M12 8V3"/><path d="M20 21v-5"/><path d="M20 12V3"/><path d="M2 14h4"/><path d="M10 8h4"/><path d="M18 16h4"/></svg></span><h3>Equalizer 15 band</h3><p>Atur kurva, bass, treble &amp; preamp.</p></div>
+      <div class="feature reveal"><span class="feature__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h13"/><path d="M3 12h9"/><path d="M3 18h9"/><path d="M18 11v8"/><path d="M14 15h8"/></svg></span><h3>Share HD</h3><p>Kartu lagu &amp; lirik ke IG/WA.</p></div>
+      <div class="feature reveal"><span class="feature__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="16" height="10" rx="2"/><path d="M22 11v2"/><path d="M6 11v2"/></svg></span><h3>Mode Offline</h3><p>Simpan lagu, dengar tanpa kuota.</p></div>
     </section>
 
     <section class="panel reveal" style="margin-top:14px">
@@ -129,10 +145,9 @@
         <span class="tag" id="whats-new-tag">v1.3.1</span>
       </div>
       <ul class="news" id="whats-new">
-        <li>Kini tersedia untuk Windows 10/11 PC (.exe installer &amp; portable .zip) 100% standalone dengan server musik Rust bawaan &amp; Equalizer 15-band WebAudio — tanpa Python</li>
-        <li>Rilis resmi Apple: iPhone &amp; iPad (.ipa) dengan engine AVPlayer native, Lock Screen / Dynamic Island / AirPods, &amp; macOS Apple Silicon (.dmg) standalone</li>
-        <li>Streaming anti-throttle hingga 10× lebih cepat (buffering instan) + pre-buffer cache sementara &amp; perbaikan durasi fMP4</li>
-        <li>Android v1.3.1: Full-Screen punch-hole, anti-glitch WebView, watchdog buffering 8 detik, &amp; kontrol penyimpanan offline</li>
+        <li>Rilis Windows PC (.exe &amp; .zip) 100% standalone tanpa Python</li>
+        <li>Rilis iPhone, iPad (.ipa) &amp; macOS (.dmg) dengan audio native</li>
+        <li>Streaming anti-throttle 10× lebih cepat &amp; perbaikan buffering</li>
       </ul>
     </section>
 
@@ -140,6 +155,6 @@
       Dibuat oleh <a href="https://github.com/h3rwthme">@h3rwthme</a> · <a href="https://github.com/h3rwthme/Music-/releases">Semua rilis</a>
     </footer>
   </main>
-  <script src="site.js?v=7" defer></script>
+  <script src="site.js?v=8" defer></script>
 </body>
 </html>

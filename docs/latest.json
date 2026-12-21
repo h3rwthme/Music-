@@ -2,7 +2,7 @@
     "tag": "v1.3.1",
     "build": 1030105,
     "title": "Music Player v1.3.1",
-    "notes": "Kini tersedia untuk Windows 10/11 PC (.exe installer & portable .zip) 100% standalone dengan server musik Rust bawaan & Equalizer 15-band WebAudio — tanpa Python!\nFix total buffering berat saat keluar/kembali ke app & pindah jaringan (Android + iOS + macOS + Windows): deteksi & batalkan download zombie otomatis + reset URL IP lama\nStreaming anti-throttle &range= hingga 10x lebih cepat (chunk awal 128 KB) + pre-buffer lagu berikutnya ke cache sementara (0 MB storage permanen)\nWatchdog anti-macet prepareAsync() 8 detik di Android, AVPlayer stall recovery di iOS/iPadOS, & perbaikan banner album penuh tanpa celah sisi kanan",
+    "notes": "Rilis Windows PC (.exe & portable .zip) 100% standalone tanpa Python\nRilis iPhone, iPad (.ipa) & macOS (.dmg) dengan audio native\nStreaming anti-throttle 10× lebih cepat & perbaikan buffering pindah jaringan",
     "download_url": "https://github.com/h3rwthme/Music-/releases/download/v1.3.1/music-player.apk",
     "page_url": "https://github.com/h3rwthme/Music-/releases/tag/v1.3.1",
     "size_bytes": 9865192,

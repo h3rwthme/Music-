@@ -440,6 +440,30 @@ a.figure[href*="virustotal"]::after { content: "Buka di VirusTotal"; }
 @media (min-width: 721px) { .gallery--tall { max-width: 440px; } }
 
 /* ---------- Kartu Unduhan Multi-Platform (Android, iPhone/iPad, macOS, Windows) ---------- */
+.btn-hero {
+  padding: 14px 28px;
+  font-size: 1rem;
+  gap: 10px;
+}
+.btn-os-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.btn-os-icon .icon {
+  width: 18px;
+  height: 18px;
+}
+.hero__more-link {
+  color: var(--muted);
+  text-decoration: none;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 1px;
+}
+.hero__more-link:hover {
+  color: var(--text);
+  border-color: var(--border-hi);
+}
 .platform-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -450,11 +474,24 @@ a.figure[href*="virustotal"]::after { content: "Buka di VirusTotal"; }
   display: flex;
   flex-direction: column;
   gap: 10px;
-  padding: 18px;
+  padding: 16px 18px;
   border-radius: var(--radius);
   background: var(--surface);
   border: 1px solid var(--border);
-  transition: border-color 0.2s ease, transform 0.2s ease;
+  transition: border-color 0.2s ease, transform 0.2s ease, background 0.2s ease;
+}
+.platform-card.is-current {
+  border-color: rgba(255, 255, 255, 0.32);
+  background: var(--surface-hi);
+}
+.platform-card__tags {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.tag--device {
+  background: var(--accent);
+  color: var(--on-accent);
 }
 .platform-card__head {
   display: flex;
