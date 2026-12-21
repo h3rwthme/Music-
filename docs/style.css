@@ -439,10 +439,10 @@ a.figure[href*="virustotal"]::after { content: "Buka di VirusTotal"; }
 .gallery--tall { grid-template-columns: repeat(2, 1fr); }
 @media (min-width: 721px) { .gallery--tall { max-width: 440px; } }
 
-/* ---------- Kartu Unduhan Multi-Platform (Android, iPhone/iPad, macOS) ---------- */
+/* ---------- Kartu Unduhan Multi-Platform (Android, iPhone/iPad, macOS, Windows) ---------- */
 .platform-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
   margin-top: 12px;
 }

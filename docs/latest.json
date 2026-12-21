@@ -2,7 +2,7 @@
     "tag": "v1.3.1",
     "build": 1030105,
     "title": "Music Player v1.3.1",
-    "notes": "Fix total buffering berat saat keluar/kembali ke app & pindah jaringan (Android + iOS + macOS): deteksi & batalkan download zombie otomatis + reset URL IP lama tanpa perlu hapus cache\nStreaming anti-throttle &range= hingga 10x lebih cepat (chunk awal 128 KB) + hidupkan kembali pre-buffer lagu berikutnya ke cache sementara (0 MB storage permanen)\nWatchdog anti-macet prepareAsync() 8 detik di Android & AVPlayer stall recovery di iOS/iPadOS + tombol Play self-healing\nFix celah kanan banner album/playlist di semua perangkat + rilis penuh Android, iPhone/iPad (.ipa), & macOS (.dmg)",
+    "notes": "Kini tersedia untuk Windows 10/11 PC (.exe installer & portable .zip) 100% standalone dengan server musik Rust bawaan & Equalizer 15-band WebAudio — tanpa Python!\nFix total buffering berat saat keluar/kembali ke app & pindah jaringan (Android + iOS + macOS + Windows): deteksi & batalkan download zombie otomatis + reset URL IP lama\nStreaming anti-throttle &range= hingga 10x lebih cepat (chunk awal 128 KB) + pre-buffer lagu berikutnya ke cache sementara (0 MB storage permanen)\nWatchdog anti-macet prepareAsync() 8 detik di Android, AVPlayer stall recovery di iOS/iPadOS, & perbaikan banner album penuh tanpa celah sisi kanan",
     "download_url": "https://github.com/h3rwthme/Music-/releases/download/v1.3.1/music-player.apk",
     "page_url": "https://github.com/h3rwthme/Music-/releases/tag/v1.3.1",
     "size_bytes": 9865192,
@@ -13,5 +13,11 @@
     "macos_download_url": "https://github.com/h3rwthme/Music-/releases/download/v1.3.1/music-player-macos.dmg",
     "macos_size_bytes": 6864592,
     "macos_sha256": "a2c8dc059045520145b783572f6d903ebdaa484a98c4ae4781680accaf95402c",
-    "published_at": "2026-12-21T11:01:00Z"
+    "windows_download_url": "https://github.com/h3rwthme/Music-/releases/download/v1.3.1/music-player-setup.exe",
+    "windows_size_bytes": 4352529,
+    "windows_sha256": "59a7f442090d25e2ada69dae5657be142b204dfe903785f30f4e6c1ef9c2d7d9",
+    "windows_zip_download_url": "https://github.com/h3rwthme/Music-/releases/download/v1.3.1/music-player-windows.zip",
+    "windows_zip_size_bytes": 5858664,
+    "windows_zip_sha256": "d21b7514b1309b132d1f944d8b3eaf3d944f1fc3e5ec2f9c56b2f3c35f84445f",
+    "published_at": "2026-12-21T11:22:02Z"
 }

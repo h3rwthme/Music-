@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="color-scheme" content="dark" />
   <meta name="theme-color" content="#0a0a0b" />
-  <meta name="description" content="Hasil scan VirusTotal, izin aplikasi, dan verifikasi SHA-256 Music Player untuk Android APK, iOS/iPadOS IPA, dan macOS DMG." />
+  <meta name="description" content="Hasil scan VirusTotal, izin aplikasi, dan verifikasi SHA-256 Music Player untuk Android APK, iOS/iPadOS IPA, macOS DMG, dan Windows EXE/ZIP." />
   <title>Keamanan Music Player</title>
   <link rel="icon" type="image/svg+xml" href="img/icon.svg" />
-  <link rel="stylesheet" href="style.css?v=6" />
+  <link rel="stylesheet" href="style.css?v=7" />
   <script>document.documentElement.classList.add("js");</script>
   <script type="speculationrules">{"prerender":[{"source":"list","urls":["index.html","cara-install.html","cara-install-ios.html","fitur.html"],"eagerness":"moderate"}]}</script>
 </head>
@@ -66,6 +66,18 @@
             <button type="button" class="chip-btn" data-copy-target="macos-sha256">Salin</button>
           </div>
         </div>
+        <div class="hash-bar">
+          <div><span>Windows EXE Installer SHA-256 (<span id="hash-ver-win">v1.3.1</span>): </span><code id="windows-sha256">59a7f442090d25e2ada69dae5657be142b204dfe903785f30f4e6c1ef9c2d7d9</code></div>
+          <div class="hash-bar__actions">
+            <button type="button" class="chip-btn" data-copy-target="windows-sha256">Salin</button>
+          </div>
+        </div>
+        <div class="hash-bar">
+          <div><span>Windows Portable ZIP SHA-256 (<span id="hash-ver-win-zip">v1.3.1</span>): </span><code id="windows-zip-sha256">d21b7514b1309b132d1f944d8b3eaf3d944f1fc3e5ec2f9c56b2f3c35f84445f</code></div>
+          <div class="hash-bar__actions">
+            <button type="button" class="chip-btn" data-copy-target="windows-zip-sha256">Salin</button>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -90,6 +102,6 @@
       Dibuat oleh <a href="https://github.com/h3rwthme">@h3rwthme</a> · <a href="https://github.com/h3rwthme/Music-/releases">Semua rilis</a>
     </footer>
   </main>
-  <script src="site.js?v=6" defer></script>
+  <script src="site.js?v=7" defer></script>
 </body>
 </html>

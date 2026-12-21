@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/icon.svg" alt="Music Player Logo" width="88" height="88" />
   <h1>Music Player</h1>
-  <p><strong>A lightweight cross-platform music &amp; podcast player for Android, iPhone, iPad, and macOS with a clean single-tone Onyx theme, built with Rust, Dioxus 0.7, and native platform audio engines.</strong></p>
+  <p><strong>A lightweight cross-platform music &amp; podcast player for Android, iPhone, iPad, macOS, and Windows PC with a clean single-tone Onyx theme, built with Rust, Dioxus 0.7, and native platform audio engines.</strong></p>
 
   <p>
     <a href="https://github.com/h3rwthme/Music-/releases/latest">
@@ -12,11 +12,12 @@
     <img src="https://img.shields.io/badge/Android-7.0%2B%20(arm64)-3ddc84?style=for-the-badge&logo=android&logoColor=black" alt="Android arm64" />
     <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-15%E2%80%9327%20(.ipa)-18181b?style=for-the-badge&logo=apple&logoColor=white" alt="iOS iPadOS IPA" />
     <img src="https://img.shields.io/badge/macOS-Apple%20Silicon%20(.dmg)-18181b?style=for-the-badge&logo=apple&logoColor=white" alt="macOS DMG" />
+    <img src="https://img.shields.io/badge/Windows-10%2F11%20x64%20(.exe)-0078d4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows EXE" />
   </p>
 
   <p>
     <a href="https://github.com/h3rwthme/Music-/releases/latest/download/music-player.apk">
-      <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Android%20APK-9.3%20MB-1db954?style=for-the-badge" alt="Download Android APK" />
+      <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Android%20APK-9.4%20MB-1db954?style=for-the-badge" alt="Download Android APK" />
     </a>
     &nbsp;
     <a href="https://github.com/h3rwthme/Music-/releases/latest/download/music-player-ios.ipa">
@@ -25,6 +26,14 @@
     &nbsp;
     <a href="https://github.com/h3rwthme/Music-/releases/latest/download/music-player-macos.dmg">
       <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20macOS%20DMG-6.5%20MB-27272a?style=for-the-badge&logo=apple&logoColor=white" alt="Download macOS DMG" />
+    </a>
+    &nbsp;
+    <a href="https://github.com/h3rwthme/Music-/releases/latest/download/music-player-setup.exe">
+      <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Windows%20EXE-4.2%20MB-0078d4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows EXE" />
+    </a>
+    &nbsp;
+    <a href="https://github.com/h3rwthme/Music-/releases/latest/download/music-player-windows.zip">
+      <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Windows%20ZIP-5.6%20MB-3f3f46?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows Portable ZIP" />
     </a>
   </p>
 

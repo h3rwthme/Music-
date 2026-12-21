@@ -53,6 +53,7 @@
   var ua = navigator.userAgent || "";
   var isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
   var isMac = !isIOS && /Macintosh|Mac OS X/i.test(ua);
+  var isWin = !isIOS && !isMac && /Windows|Win64|Win32/i.test(ua);
   var topCta = document.querySelector(".topnav__cta");
   if (topCta) {
     var span = topCta.querySelector("span");
@@ -62,6 +63,9 @@
     } else if (isMac) {
       topCta.href = "https://github.com/h3rwthme/Music-/releases/latest/download/music-player-macos.dmg";
       if (span) span.textContent = "Unduh Mac";
+    } else if (isWin) {
+      topCta.href = "https://github.com/h3rwthme/Music-/releases/latest/download/music-player-setup.exe";
+      if (span) span.textContent = "Unduh Windows";
     }
   }
 
@@ -97,14 +101,17 @@
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (j) {
       if (!j || !j.tag) return;
-      text("release-label", j.tag + " · Android · iPhone & iPad · macOS");
+      text("release-label", j.tag + " · Android · iPhone & iPad · macOS · Windows");
       text("whats-new-tag", j.tag);
       text("hash-ver", j.tag);
       text("hash-ver-ios", j.tag);
       text("hash-ver-mac", j.tag);
+      text("hash-ver-win", j.tag);
+      text("hash-ver-win-zip", j.tag);
       if (j.size_bytes > 0) text("size-android", fmtMb(j.size_bytes));
       if (j.ios_size_bytes > 0) text("size-ios", fmtMb(j.ios_size_bytes));
       if (j.macos_size_bytes > 0) text("size-macos", fmtMb(j.macos_size_bytes));
+      if (j.windows_size_bytes > 0) text("size-windows", fmtMb(j.windows_size_bytes));
       if (j.published_at) {
         var dt = new Date(j.published_at).toLocaleDateString("id-ID", { year: "numeric", month: "short", day: "numeric" });
         text("release-date", "Diperbarui " + dt + " · gratis, tanpa iklan, tanpa akun");
@@ -131,6 +138,8 @@
       }
       if (j.ios_sha256) text("ios-sha256", j.ios_sha256);
       if (j.macos_sha256) text("macos-sha256", j.macos_sha256);
+      if (j.windows_sha256) text("windows-sha256", j.windows_sha256);
+      if (j.windows_zip_sha256) text("windows-zip-sha256", j.windows_zip_sha256);
     })
     .catch(function () { /* offline: pakai teks bawaan halaman */ });
 
