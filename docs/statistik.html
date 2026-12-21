@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#0a0a0b" />
+  <meta name="description" content="Statistik publik jumlah unduhan Music Player di Android, iPhone, iPad, macOS, dan Windows — diambil langsung dari GitHub Releases tanpa pelacak." />
+  <title>Statistik Unduhan — Music Player</title>
+  <link rel="icon" type="image/svg+xml" href="img/icon.svg" />
+  <link rel="stylesheet" href="style.css?v=9" />
+  <script>document.documentElement.classList.add("js");</script>
+  <script type="speculationrules">{"prerender":[{"source":"list","urls":["index.html","cara-install.html","cara-install-ios.html","keamanan.html","fitur.html"],"eagerness":"moderate"}]}</script>
+</head>
+<body>
+  <header class="topnav" id="topnav">
+    <nav class="topnav__inner" aria-label="Navigasi utama">
+      <a class="topnav__brand" href="index.html">
+        <img src="img/icon.svg" width="28" height="28" alt="" />
+        <span>Music Player</span>
+      </a>
+      <div class="topnav__links" id="nav-menu">
+        <a href="index.html">Beranda</a>
+        <a href="cara-install.html">Android</a>
+        <a href="cara-install-ios.html">iPhone &amp; Mac</a>
+        <a href="keamanan.html">Keamanan</a>
+        <a href="fitur.html">Fitur</a>
+        <a href="statistik.html" aria-current="page">Statistik</a>
+      </div>
+      <div class="topnav__right">
+        <a class="topnav__cta" href="https://github.com/h3rwthme/Music-/releases/latest/download/music-player.apk"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Unduh</span></a>
+        <button class="topnav__burger" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="nav-menu"><svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg><svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg></button>
+      </div>
+    </nav>
+  </header>
+  <div class="nav-scrim" aria-hidden="true"></div>
+
+  <main class="wrap" id="main" data-stats-page="1">
+    <div class="page-head">
+      <h1>Statistik unduhan</h1>
+      <p>Jumlah unduhan terbuka Music Player di semua platform — diambil langsung dari GitHub Releases, tanpa cookie dan tanpa pelacak.</p>
+    </div>
+
+    <section class="panel stat-hero reveal">
+      <div class="stat-hero__main">
+        <span class="pill"><span class="dot"></span><span id="stats-status">Live · GitHub Releases</span></span>
+        <div class="stat-hero__num" id="stats-total">246</div>
+        <p class="stat-hero__label">Total unduhan dari seluruh rilis</p>
+      </div>
+      <div class="stat-hero__side">
+        <div class="stat-mini">
+          <span class="stat-mini__val" id="stats-releases">19</span>
+          <span class="stat-mini__lbl">Total versi rilis</span>
+        </div>
+        <div class="stat-mini">
+          <span class="stat-mini__val" id="stats-latest-tag">v1.3.1</span>
+          <span class="stat-mini__lbl">Versi terbaru</span>
+        </div>
+        <button type="button" class="chip-btn" id="stats-refresh">Segarkan</button>
+      </div>
+    </section>
+
+    <h2 class="section-title reveal">Per platform</h2>
+    <section class="stat-grid">
+      <article class="stat-card reveal">
+        <div class="stat-card__top">
+          <span class="stat-card__name">Android</span>
+          <span class="tag">.apk</span>
+        </div>
+        <div class="stat-card__num" id="stats-android">244</div>
+        <div class="stat-card__bar"><div class="stat-card__fill" id="bar-android" style="width:99%"></div></div>
+        <p class="stat-card__sub" id="pct-android">99% dari total unduhan</p>
+      </article>
+
+      <article class="stat-card reveal">
+        <div class="stat-card__top">
+          <span class="stat-card__name">iPhone &amp; iPad</span>
+          <span class="tag">.ipa</span>
+        </div>
+        <div class="stat-card__num" id="stats-ios">1</div>
+        <div class="stat-card__bar"><div class="stat-card__fill" id="bar-ios" style="width:2%"></div></div>
+        <p class="stat-card__sub" id="pct-ios">Baru hadir di v1.3.1</p>
+      </article>
+
+      <article class="stat-card reveal">
+        <div class="stat-card__top">
+          <span class="stat-card__name">Windows</span>
+          <span class="tag">.exe / .zip</span>
+        </div>
+        <div class="stat-card__num" id="stats-windows">1</div>
+        <div class="stat-card__bar"><div class="stat-card__fill" id="bar-windows" style="width:2%"></div></div>
+        <p class="stat-card__sub" id="pct-windows">Baru hadir di v1.3.1</p>
+      </article>
+
+      <article class="stat-card reveal">
+        <div class="stat-card__top">
+          <span class="stat-card__name">macOS</span>
+          <span class="tag">.dmg</span>
+        </div>
+        <div class="stat-card__num" id="stats-macos">0</div>
+        <div class="stat-card__bar"><div class="stat-card__fill" id="bar-macos" style="width:0%"></div></div>
+        <p class="stat-card__sub" id="pct-macos">Baru hadir di v1.3.1</p>
+      </article>
+    </section>
+
+    <section class="panel reveal" style="margin-top:16px">
+      <div class="panel__head">
+        <h2 class="panel__title">Riwayat unduhan per rilis</h2>
+        <span class="tag" id="stats-updated">Transparan · GitHub API</span>
+      </div>
+      <div class="rel-list" id="stats-release-list">
+        <p class="lead" style="margin:0">Memuat riwayat rilis terbaru…</p>
+      </div>
+    </section>
+
+    <div class="cta-bar reveal">
+      <div><strong>Belum coba Music Player?</strong><p class="lead" style="margin:2px 0 0">Gratis untuk Android, iPhone, iPad, macOS, &amp; Windows.</p></div>
+      <div class="actions">
+        <a class="btn btn-secondary" href="keamanan.html">Cek keamanan</a>
+        <a class="btn btn-primary" href="index.html#unduh"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Unduh sekarang</a>
+      </div>
+    </div>
+
+    <footer>
+      Dibuat oleh <a href="https://github.com/h3rwthme">@h3rwthme</a> · <a href="https://github.com/h3rwthme/Music-/releases">Semua rilis</a>
+    </footer>
+  </main>
+  <script src="site.js?v=9" defer></script>
+</body>
+</html>

@@ -233,22 +233,140 @@
     bindCopy(el, el.getAttribute("data-copy-target"));
   });
 
-  // ---------- 4. Event klik unduhan privat ke Umami (tanpa cookie/pelacak invasif) ----------
-  document.addEventListener("click", function (e) {
-    var a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
-    if (!a || !window.umami || typeof window.umami.track !== "function") return;
-    var href = a.getAttribute("href") || "";
-    if (href.indexOf("/releases/") === -1 && !/\.(apk|ipa|dmg|exe|zip)(\?|$)/i.test(href)) return;
-    var ev = null;
-    if (/\.apk(\?|$)/i.test(href)) ev = "download-android-apk";
-    else if (/\.ipa(\?|$)/i.test(href)) ev = "download-ios-ipa";
-    else if (/\.dmg(\?|$)/i.test(href)) ev = "download-macos-dmg";
-    else if (/\.exe(\?|$)/i.test(href)) ev = "download-windows-exe";
-    else if (/\.zip(\?|$)/i.test(href)) ev = "download-windows-zip";
-    if (!ev) return;
-    var file = href.split("/").pop().split("?")[0];
-    try {
-      window.umami.track(ev, { file: file, os: osKey, page: location.pathname });
-    } catch (_) {}
-  });
+  // ---------- 4. Statistik Unduhan Terbuka (langsung dari GitHub Releases API, 0 pelacak) ----------
+  var STATS_CACHE_KEY = "mp_gh_release_stats_v1";
+  var STATS_TTL_MS = 5 * 60 * 1000;
+  var pillEl = document.getElementById("total-downloads-pill");
+  var isStatsPage = !!document.querySelector("[data-stats-page]");
+
+  function fmtNum(n) {
+    return (Number(n) || 0).toLocaleString("id-ID");
+  }
+
+  function renderStats(releases, fromCache) {
+    if (!Array.isArray(releases) || !releases.length) return;
+    var total = 0, android = 0, ios = 0, macos = 0, windows = 0;
+    var rows = [];
+    var maxRow = 1;
+
+    releases.forEach(function (rel) {
+      var assets = Array.isArray(rel.assets) ? rel.assets : [];
+      var rSum = 0;
+      assets.forEach(function (a) {
+        var c = Number(a.download_count || 0);
+        var name = String(a.name || "").toLowerCase();
+        rSum += c;
+        total += c;
+        if (name.endsWith(".apk")) android += c;
+        else if (name.endsWith(".ipa")) ios += c;
+        else if (name.endsWith(".dmg")) macos += c;
+        else if (name.endsWith(".exe") || name.endsWith(".zip")) windows += c;
+      });
+      if (rSum > maxRow) maxRow = rSum;
+      rows.push({
+        tag: String(rel.tag_name || ""),
+        url: String(rel.html_url || "https://github.com/h3rwthme/Music-/releases"),
+        date: rel.published_at ? new Date(rel.published_at).toLocaleDateString("id-ID", { day: "2-digit", month: "short", year: "2-digit" }) : "",
+        count: rSum
+      });
+    });
+
+    if (pillEl && total > 0) {
+      pillEl.textContent = fmtNum(total) + " unduhan";
+    }
+    if (!isStatsPage) return;
+
+    text("stats-total", fmtNum(total));
+    text("stats-releases", fmtNum(releases.length));
+    if (rows[0] && rows[0].tag) text("stats-latest-tag", rows[0].tag);
+    text("stats-status", fromCache ? "Live (cache 5 mnt) · GitHub Releases" : "Live · GitHub Releases");
+
+    function setPlatform(key, val) {
+      text("stats-" + key, fmtNum(val));
+      var pct = total > 0 ? Math.round((val / total) * 100) : 0;
+      var bar = document.getElementById("bar-" + key);
+      if (bar) bar.style.width = (val > 0 ? Math.max(pct, 3) : 0) + "%";
+      text("pct-" + key, val > 0 ? pct + "% dari total unduhan" : "Baru hadir di " + (rows[0] ? rows[0].tag : "v1.3.1"));
+    }
+    setPlatform("android", android);
+    setPlatform("ios", ios);
+    setPlatform("windows", windows);
+    setPlatform("macos", macos);
+
+    var listEl = document.getElementById("stats-release-list");
+    if (listEl) {
+      listEl.textContent = "";
+      rows.forEach(function (r) {
+        var a = document.createElement("a");
+        a.className = "rel-row";
+        a.href = r.url;
+        a.target = "_blank";
+        a.rel = "noopener";
+
+        var tag = document.createElement("span");
+        tag.className = "rel-row__tag";
+        tag.textContent = r.tag;
+
+        var dt = document.createElement("span");
+        dt.className = "rel-row__date";
+        dt.textContent = r.date;
+
+        var barWrap = document.createElement("span");
+        barWrap.className = "rel-row__bar";
+        var fill = document.createElement("span");
+        fill.className = "rel-row__fill";
+        fill.style.display = "block";
+        fill.style.width = (r.count > 0 ? Math.max(4, Math.round((r.count / maxRow) * 100)) : 0) + "%";
+        barWrap.appendChild(fill);
+
+        var cnt = document.createElement("span");
+        cnt.className = "rel-row__count";
+        cnt.textContent = fmtNum(r.count);
+
+        a.appendChild(tag);
+        a.appendChild(dt);
+        a.appendChild(barWrap);
+        a.appendChild(cnt);
+        listEl.appendChild(a);
+      });
+    }
+  }
+
+  function loadGithubStats(force) {
+    if (!pillEl && !isStatsPage) return;
+    if (!force) {
+      try {
+        var raw = localStorage.getItem(STATS_CACHE_KEY);
+        if (raw) {
+          var cached = JSON.parse(raw);
+          if (cached && cached.at && (Date.now() - cached.at) < STATS_TTL_MS && Array.isArray(cached.data)) {
+            renderStats(cached.data, true);
+            return;
+          }
+        }
+      } catch (_) {}
+    }
+    fetch("https://api.github.com/repos/h3rwthme/Music-/releases?per_page=100", {
+      headers: { "Accept": "application/vnd.github+json" }
+    })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (data) {
+        if (!Array.isArray(data)) return;
+        try { localStorage.setItem(STATS_CACHE_KEY, JSON.stringify({ at: Date.now(), data: data })); } catch (_) {}
+        renderStats(data, false);
+      })
+      .catch(function () {
+        if (isStatsPage) text("stats-status", "Snapshot terakhir (GitHub API sedang sibuk)");
+      });
+  }
+
+  loadGithubStats(false);
+  var refreshBtn = document.getElementById("stats-refresh");
+  if (refreshBtn) {
+    refreshBtn.addEventListener("click", function () {
+      refreshBtn.textContent = "Memuat…";
+      loadGithubStats(true);
+      setTimeout(function () { refreshBtn.textContent = "Segarkan"; }, 900);
+    });
+  }
 })();
