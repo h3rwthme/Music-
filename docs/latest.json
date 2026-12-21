@@ -14,10 +14,10 @@
     "macos_size_bytes": 6864592,
     "macos_sha256": "a2c8dc059045520145b783572f6d903ebdaa484a98c4ae4781680accaf95402c",
     "windows_download_url": "https://github.com/h3rwthme/Music-/releases/download/v1.3.1/music-player-setup.exe",
-    "windows_size_bytes": 4352529,
-    "windows_sha256": "59a7f442090d25e2ada69dae5657be142b204dfe903785f30f4e6c1ef9c2d7d9",
+    "windows_size_bytes": 4302126,
+    "windows_sha256": "1107994cb071448676a5c294d70e9de2c5b645302eaccd3807f307fba4122cbc",
     "windows_zip_download_url": "https://github.com/h3rwthme/Music-/releases/download/v1.3.1/music-player-windows.zip",
-    "windows_zip_size_bytes": 5858664,
-    "windows_zip_sha256": "d21b7514b1309b132d1f944d8b3eaf3d944f1fc3e5ec2f9c56b2f3c35f84445f",
-    "published_at": "2026-12-21T11:22:02Z"
+    "windows_zip_size_bytes": 5894207,
+    "windows_zip_sha256": "f4cb6ed6eb9e581f2fda3e50948e658defb46ded19453d2f6ccb2ea599dbee01",
+    "published_at": "2026-12-21T11:44:27Z"
 }
