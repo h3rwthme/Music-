@@ -232,4 +232,23 @@
   Array.prototype.slice.call(document.querySelectorAll("[data-copy-target]")).forEach(function (el) {
     bindCopy(el, el.getAttribute("data-copy-target"));
   });
+
+  // ---------- 4. Event klik unduhan privat ke Umami (tanpa cookie/pelacak invasif) ----------
+  document.addEventListener("click", function (e) {
+    var a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
+    if (!a || !window.umami || typeof window.umami.track !== "function") return;
+    var href = a.getAttribute("href") || "";
+    if (href.indexOf("/releases/") === -1 && !/\.(apk|ipa|dmg|exe|zip)(\?|$)/i.test(href)) return;
+    var ev = null;
+    if (/\.apk(\?|$)/i.test(href)) ev = "download-android-apk";
+    else if (/\.ipa(\?|$)/i.test(href)) ev = "download-ios-ipa";
+    else if (/\.dmg(\?|$)/i.test(href)) ev = "download-macos-dmg";
+    else if (/\.exe(\?|$)/i.test(href)) ev = "download-windows-exe";
+    else if (/\.zip(\?|$)/i.test(href)) ev = "download-windows-zip";
+    if (!ev) return;
+    var file = href.split("/").pop().split("?")[0];
+    try {
+      window.umami.track(ev, { file: file, os: osKey, page: location.pathname });
+    } catch (_) {}
+  });
 })();
