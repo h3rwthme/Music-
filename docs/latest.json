@@ -8,10 +8,10 @@
     "size_bytes": 9742328,
     "sha256": "f066759ac873d0aab4ae61419661b7045b66f78aaf48a980b4cffd67e6ecf86b",
     "ios_download_url": "https://github.com/h3rwthme/Music-/releases/download/v1.3.1/music-player-ios.ipa",
-    "ios_size_bytes": 5951247,
-    "ios_sha256": "239de4b0fdb805b309d93a901317be5f8c42024cfc7d9ad0d77bdbb09e61204d",
+    "ios_size_bytes": 5954125,
+    "ios_sha256": "3ea30ad697e0c4ccd9fa3a5af7a16fd147e63c89d6e0c632ab12cd1b8a7793ee",
     "macos_download_url": "https://github.com/h3rwthme/Music-/releases/download/v1.3.1/music-player-macos.dmg",
-    "macos_size_bytes": 6862477,
-    "macos_sha256": "21037249193f95537f1154293ae3be1cb9c475e7b9708031962fcd86e5c291ee",
-    "published_at": "2026-12-20T15:20:00Z"
+    "macos_size_bytes": 6867254,
+    "macos_sha256": "c51c0be688aa9fd45940403fccf315a5d2ffc30cace46e7b78efc99076a6fad8",
+    "published_at": "2026-12-21T09:56:00Z"
 }
