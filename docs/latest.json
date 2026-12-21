@@ -1,17 +1,17 @@
 {
     "tag": "v1.3.1",
-    "build": 1030104,
+    "build": 1030105,
     "title": "Music Player v1.3.1",
-    "notes": "Rilis resmi Apple: iPhone & iPad (.ipa) dengan engine AVPlayer native, Lock Screen / Dynamic Island / AirPods, & background playback anti-mati saat layar terkunci\niPadOS 27 full-screen Desktop layout (termasuk Split View & Stage Manager) + macOS Apple Silicon (.dmg) 100% standalone dengan Equalizer 15-band WebAudio\nStreaming anti-throttle hingga 10x lebih cepat (buffering instan) + perbaikan durasi fMP4 & banner album penuh tanpa celah sisi kanan\nAndroid v1.3.1: Full-Screen punch-hole, anti-glitch WebView, Bagikan Lirik bersih, & kontrol penyimpanan offline",
+    "notes": "Fix total buffering berat saat keluar/kembali ke app & pindah jaringan (Android + iOS + macOS): deteksi & batalkan download zombie otomatis + reset URL IP lama tanpa perlu hapus cache\nStreaming anti-throttle &range= hingga 10x lebih cepat (chunk awal 128 KB) + hidupkan kembali pre-buffer lagu berikutnya ke cache sementara (0 MB storage permanen)\nWatchdog anti-macet prepareAsync() 8 detik di Android & AVPlayer stall recovery di iOS/iPadOS + tombol Play self-healing\nFix celah kanan banner album/playlist di semua perangkat + rilis penuh Android, iPhone/iPad (.ipa), & macOS (.dmg)",
     "download_url": "https://github.com/h3rwthme/Music-/releases/download/v1.3.1/music-player.apk",
     "page_url": "https://github.com/h3rwthme/Music-/releases/tag/v1.3.1",
-    "size_bytes": 9742328,
-    "sha256": "f066759ac873d0aab4ae61419661b7045b66f78aaf48a980b4cffd67e6ecf86b",
+    "size_bytes": 9865192,
+    "sha256": "e30e49ce3ed4b1076acf0c0d3fa73dcbfb4a9f9f0bb4a37d76177374546baaa9",
     "ios_download_url": "https://github.com/h3rwthme/Music-/releases/download/v1.3.1/music-player-ios.ipa",
     "ios_size_bytes": 5961185,
     "ios_sha256": "b3afb3c355af2365f6ff1212cd695709a5091b81d119ba88fdf70ac649100b77",
     "macos_download_url": "https://github.com/h3rwthme/Music-/releases/download/v1.3.1/music-player-macos.dmg",
     "macos_size_bytes": 6864592,
     "macos_sha256": "a2c8dc059045520145b783572f6d903ebdaa484a98c4ae4781680accaf95402c",
-    "published_at": "2026-12-21T10:45:00Z"
+    "published_at": "2026-12-21T11:01:00Z"
 }
