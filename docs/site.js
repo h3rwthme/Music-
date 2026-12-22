@@ -54,7 +54,9 @@
   var isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
   var isMac = !isIOS && /Macintosh|Mac OS X/i.test(ua);
   var isWin = !isIOS && !isMac && /Windows|Win64|Win32/i.test(ua);
-  var osKey = isWin ? "windows" : isMac ? "macos" : isIOS ? "ios" : "android";
+  var isAndroid = /Android/i.test(ua);
+  var isLinux = !isIOS && !isMac && !isWin && !isAndroid && /Linux|X11/i.test(ua);
+  var osKey = isWin ? "windows" : isMac ? "macos" : isIOS ? "ios" : isLinux ? "linux" : "android";
 
   var BASE_DL = "https://github.com/h3rwthme/Music-/releases/latest/download/";
   var OS_CFG = {
@@ -87,6 +89,16 @@
       metaPrefix: "iOS / iPadOS · Sideloadly",
       sizeFallback: "5.7 MB",
       icon: '<svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.7c0-2.1 1.7-3.1 1.8-3.2-1-1.5-2.5-1.7-3.1-1.7-1.3-.1-2.6.8-3.2.8-.7 0-1.7-.8-2.8-.7-1.5 0-2.8.9-3.6 2.2-1.5 2.6-.4 6.5 1.1 8.6.7 1 1.6 2.2 2.7 2.2 1.1 0 1.5-.7 2.8-.7 1.3 0 1.7.7 2.8.7 1.2 0 1.9-1 2.6-2.1.8-1.2 1.2-2.4 1.2-2.5-.1 0-2.3-.9-2.3-3.6zM14.3 6.2c.6-.7 1-1.7.9-2.7-.9 0-1.9.6-2.5 1.3-.5.6-1 1.6-.9 2.6 1 .1 1.9-.5 2.5-1.2z"/></svg>'
+    },
+    linux: {
+      cta: "Unduh untuk Linux",
+      navCta: "Unduh Linux",
+      href: BASE_DL + "music-player-linux-amd64.deb",
+      altText: "AppImage (Arch)",
+      altHref: BASE_DL + "music-player-linux-x86_64.AppImage",
+      metaPrefix: "Ubuntu/Debian .deb · Fedora .rpm · Arch AppImage",
+      sizeFallback: "8.3 MB",
+      icon: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>'
     },
     android: {
       cta: "Unduh untuk Android",
@@ -172,16 +184,21 @@
       text("hash-ver", j.tag);
       text("hash-ver-ios", j.tag);
       text("hash-ver-mac", j.tag);
+      text("hash-ver-linux-deb", j.tag);
+      text("hash-ver-linux-rpm", j.tag);
+      text("hash-ver-linux-appimage", j.tag);
       text("hash-ver-win", j.tag);
       text("hash-ver-win-zip", j.tag);
       if (j.size_bytes > 0) text("size-android", fmtMb(j.size_bytes));
       if (j.ios_size_bytes > 0) text("size-ios", fmtMb(j.ios_size_bytes));
       if (j.macos_size_bytes > 0) text("size-macos", fmtMb(j.macos_size_bytes));
+      if (j.linux_deb_size_bytes > 0) text("size-linux", fmtMb(j.linux_deb_size_bytes));
       if (j.windows_size_bytes > 0) text("size-windows", fmtMb(j.windows_size_bytes));
 
       var liveBytes = osKey === "windows" ? j.windows_size_bytes
         : osKey === "macos" ? j.macos_size_bytes
         : osKey === "ios" ? j.ios_size_bytes
+        : osKey === "linux" ? j.linux_deb_size_bytes
         : j.size_bytes;
       if (heroMeta && liveBytes > 0) {
         heroMeta.textContent = cur.metaPrefix + " · " + fmtMb(liveBytes);
@@ -209,6 +226,9 @@
       }
       if (j.ios_sha256) text("ios-sha256", j.ios_sha256);
       if (j.macos_sha256) text("macos-sha256", j.macos_sha256);
+      if (j.linux_deb_sha256) text("linux-deb-sha256", j.linux_deb_sha256);
+      if (j.linux_rpm_sha256) text("linux-rpm-sha256", j.linux_rpm_sha256);
+      if (j.linux_appimage_sha256) text("linux-appimage-sha256", j.linux_appimage_sha256);
       if (j.windows_sha256) text("windows-sha256", j.windows_sha256);
       if (j.windows_zip_sha256) text("windows-zip-sha256", j.windows_zip_sha256);
     })
@@ -245,7 +265,7 @@
 
   function renderStats(releases, fromCache) {
     if (!Array.isArray(releases) || !releases.length) return;
-    var total = 0, android = 0, ios = 0, macos = 0, windows = 0;
+    var total = 0, android = 0, ios = 0, macos = 0, windows = 0, linux = 0;
     var rows = [];
     var maxRow = 1;
 
@@ -260,6 +280,7 @@
         if (name.endsWith(".apk")) android += c;
         else if (name.endsWith(".ipa")) ios += c;
         else if (name.endsWith(".dmg")) macos += c;
+        else if (name.endsWith(".deb") || name.endsWith(".rpm") || name.endsWith(".appimage")) linux += c;
         else if (name.endsWith(".exe") || name.endsWith(".zip")) windows += c;
       });
       if (rSum > maxRow) maxRow = rSum;
@@ -292,6 +313,7 @@
     setPlatform("ios", ios);
     setPlatform("windows", windows);
     setPlatform("macos", macos);
+    setPlatform("linux", linux);
 
     var listEl = document.getElementById("stats-release-list");
     if (listEl) {

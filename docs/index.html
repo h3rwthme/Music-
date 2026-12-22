@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="color-scheme" content="dark" />
   <meta name="theme-color" content="#0a0a0b" />
-  <meta name="description" content="Pemutar musik & podcast ringan untuk Android, iPhone, iPad, macOS, dan Windows. Gratis, tanpa iklan, tanpa akun." />
+  <meta name="description" content="Pemutar musik & podcast ringan untuk Android, iPhone, iPad, macOS, Windows, dan Linux (.deb, .rpm, AppImage). Gratis, tanpa iklan, tanpa akun." />
   <title>Music Player — Unduh</title>
   <link rel="icon" type="image/svg+xml" href="img/icon.svg" />
   <link rel="stylesheet" href="style.css?v=9" />
@@ -38,7 +38,7 @@
   <main class="wrap" id="main">
     <section class="hero">
       <img class="hero__logo" src="img/icon.svg" width="84" height="84" alt="Logo Music Player" fetchpriority="high" />
-      <span class="pill"><span class="dot"></span><span id="release-label">v1.3.2</span></span>
+      <span class="pill"><span class="dot"></span><span id="release-label">v1.3.3</span></span>
       <h1>Music Player</h1>
       <p class="hero__sub">Musik &amp; podcast ringan. Tanpa iklan, tanpa akun.</p>
       <div class="actions">
@@ -87,7 +87,7 @@
           </div>
           <div class="platform-card__tags">
             <span class="tag tag--device" hidden>Perangkatmu</span>
-            <span class="tag" id="size-macos">6.5 MB</span>
+            <span class="tag" id="size-macos">7.2 MB</span>
           </div>
         </div>
         <p class="platform-card__meta">Apple Silicon (M1–M4) · standalone DMG.</p>
@@ -105,7 +105,7 @@
           </div>
           <div class="platform-card__tags">
             <span class="tag tag--device" hidden>Perangkatmu</span>
-            <span class="tag" id="size-android">9.4 MB</span>
+            <span class="tag" id="size-android">9.5 MB</span>
           </div>
         </div>
         <p class="platform-card__meta">HP &amp; Tablet · Android 7.0+ (arm64).</p>
@@ -123,13 +123,32 @@
           </div>
           <div class="platform-card__tags">
             <span class="tag tag--device" hidden>Perangkatmu</span>
-            <span class="tag" id="size-ios">5.7 MB</span>
+            <span class="tag" id="size-ios">5.8 MB</span>
           </div>
         </div>
         <p class="platform-card__meta">iOS / iPadOS 15–27 · pasang via Sideloadly.</p>
         <div class="platform-card__actions">
           <a class="btn btn-primary" href="https://github.com/h3rwthme/Music-/releases/latest/download/music-player-ios.ipa">Unduh IPA</a>
           <a class="btn btn-secondary" href="cara-install-ios.html#sideloadly">Panduan</a>
+        </div>
+      </article>
+
+      <article class="platform-card reveal" data-platform="linux">
+        <div class="platform-card__head">
+          <div class="platform-card__title">
+            <span class="platform-card__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg></span>
+            <span>Linux</span>
+          </div>
+          <div class="platform-card__tags">
+            <span class="tag tag--device" hidden>Perangkatmu</span>
+            <span class="tag" id="size-linux">8.3 MB</span>
+          </div>
+        </div>
+        <p class="platform-card__meta">Ubuntu/Debian (.deb), Fedora (.rpm), &amp; Arch/Universal (.AppImage).</p>
+        <div class="platform-card__actions">
+          <a class="btn btn-primary" href="https://github.com/h3rwthme/Music-/releases/latest/download/music-player-linux-amd64.deb">.deb</a>
+          <a class="btn btn-secondary" href="https://github.com/h3rwthme/Music-/releases/latest/download/music-player-linux-x86_64.rpm">.rpm</a>
+          <a class="btn btn-secondary" href="https://github.com/h3rwthme/Music-/releases/latest/download/music-player-linux-x86_64.AppImage">AppImage (Arch)</a>
         </div>
       </article>
     </section>
@@ -144,12 +163,12 @@
     <section class="panel reveal" style="margin-top:14px">
       <div class="panel__head">
         <h2 class="panel__title">Yang baru</h2>
-        <span class="tag" id="whats-new-tag">v1.3.2</span>
+        <span class="tag" id="whats-new-tag">v1.3.3</span>
       </div>
       <ul class="news" id="whats-new">
-        <li>Fix bug pengulangan lagu &amp; sinkronisasi antrean layar mati di Android</li>
-        <li>Fix Full playback unavailable dengan fallback ANDROID &amp; iOS adaptiveFormats</li>
-        <li>Fix pindah lagu, SeekBar nyangkut &amp; updater lintas-platform (Android, iOS, macOS, Windows)</li>
+        <li>Scroll Home super mulus 120fps &amp; hemat CPU/baterai di semua perangkat</li>
+        <li>Fitur Bahasa Inggris / Bahasa Indonesia di Pengaturan + indikator TWS/AirPods/Speaker live</li>
+        <li>Antrean &amp; Smart Mix lebih akurat (anti loncat mood/genre, anti lagu berulang) + rilis perdana Linux (.deb, .rpm, .AppImage)</li>
       </ul>
     </section>
 
@@ -157,6 +176,6 @@
       Dibuat oleh <a href="https://github.com/h3rwthme">@h3rwthme</a> · <a href="https://github.com/h3rwthme/Music-/releases">Semua rilis</a>
     </footer>
   </main>
-  <script src="site.js?v=9" defer></script>
+  <script src="site.js?v=10" defer></script>
 </body>
 </html>
