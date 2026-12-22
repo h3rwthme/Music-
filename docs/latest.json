@@ -23,10 +23,10 @@
     "linux_appimage_size_bytes": 88462528,
     "linux_appimage_sha256": "59eeb2c4fb0689fabdb88874dd29e0d6fccbfa4b2fec2d2810a44edd11664df8",
     "windows_download_url": "https://github.com/h3rwthme/Music-/releases/download/v1.3.3/music-player-setup.exe",
-    "windows_size_bytes": 4353495,
-    "windows_sha256": "cfb6cdb17cc1f18d3e49c1b327b2cd09663edeed32ebd2e5a992d46654f355b7",
+    "windows_size_bytes": 4366672,
+    "windows_sha256": "84fd41e432bdcf2bdc1d407bbab21c68b7206ccaf146a308d806b9fccb385860",
     "windows_zip_download_url": "https://github.com/h3rwthme/Music-/releases/download/v1.3.3/music-player-windows.zip",
-    "windows_zip_size_bytes": 5966306,
-    "windows_zip_sha256": "b2d84322804a48bbc98c82083ef237fc47c3a224c504bb01d4e034558e0182fd",
-    "published_at": "2026-12-22T23:33:46Z"
+    "windows_zip_size_bytes": 5988121,
+    "windows_zip_sha256": "a6a2b397d87fdd7d386d668958c264545f70f67cda68ccca4ab87e075e967c5f",
+    "published_at": "2026-12-22T23:54:16Z"
 }
