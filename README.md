@@ -33,7 +33,7 @@
     </a>
     &nbsp;
     <a href="https://github.com/h3rwthme/Music-/releases/latest/download/music-player-windows.zip">
-      <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Windows%20ZIP-5.7%20MB-3f3f46?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows Portable ZIP" />
+      <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Windows%20ZIP-5.6%20MB-3f3f46?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows Portable ZIP" />
     </a>
   </p>
 
