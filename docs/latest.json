@@ -22,11 +22,11 @@
     "linux_appimage_download_url": "https://github.com/h3rwthme/Music-/releases/download/v1.3.4/music-player-linux-x86_64.AppImage",
     "linux_appimage_size_bytes": 88474816,
     "linux_appimage_sha256": "b7bb806bbc9de850a8218c599235f2f882c143e8c028d598118c1518dbe4dd55",
-    "windows_download_url": "https://github.com/h3rwthme/Music-/releases/download/v1.3.3/music-player-setup.exe",
-    "windows_size_bytes": 4366672,
-    "windows_sha256": "84fd41e432bdcf2bdc1d407bbab21c68b7206ccaf146a308d806b9fccb385860",
-    "windows_zip_download_url": "https://github.com/h3rwthme/Music-/releases/download/v1.3.3/music-player-windows.zip",
-    "windows_zip_size_bytes": 5988121,
-    "windows_zip_sha256": "a6a2b397d87fdd7d386d668958c264545f70f67cda68ccca4ab87e075e967c5f",
-    "published_at": "2026-12-23T00:21:00Z"
+    "windows_download_url": "https://github.com/h3rwthme/Music-/releases/download/v1.3.4/music-player-setup.exe",
+    "windows_size_bytes": 4406497,
+    "windows_sha256": "fd876ec8497ba42fa500dade70b67a72b00c17da65ea492f01cb2474612f8f7c",
+    "windows_zip_download_url": "https://github.com/h3rwthme/Music-/releases/download/v1.3.4/music-player-windows.zip",
+    "windows_zip_size_bytes": 6055972,
+    "windows_zip_sha256": "321c88818332d5f46dde02c9ce4370f92300af5b0027a5098bbddc9609e752ea",
+    "published_at": "2026-12-23T00:32:26Z"
 }
