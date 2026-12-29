@@ -58,14 +58,15 @@
   var isLinux = !isIOS && !isMac && !isWin && !isAndroid && /Linux|X11/i.test(ua);
   var osKey = isWin ? "windows" : isMac ? "macos" : isIOS ? "ios" : isLinux ? "linux" : "android";
 
-  var BASE_DL = "https://github.com/h3rwthme/Music-/releases/latest/download/";
+  var BASE_DL = "https://github.com/h3rwthme/Music-/releases/download/v1.3.6/";
+  var WIN_DL = "https://github.com/h3rwthme/Music-/releases/download/v1.3.6-p1/";
   var OS_CFG = {
     windows: {
       cta: "Unduh untuk Windows",
       navCta: "Unduh Windows",
-      href: BASE_DL + "music-player-setup.exe",
+      href: WIN_DL + "music-player-setup.exe",
       altText: "Portable ZIP",
-      altHref: BASE_DL + "music-player-windows.zip",
+      altHref: WIN_DL + "music-player-windows.zip",
       metaPrefix: "Windows 10/11 64-bit",
       sizeFallback: "4.2 MB",
       icon: '<svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M0 0h11.377v11.372H0zm12.623 0H24v11.372H12.623zM0 12.623h11.377V24H0zm12.623 0H24V24H12.623"/></svg>'
@@ -231,6 +232,24 @@
       if (j.linux_appimage_sha256) text("linux-appimage-sha256", j.linux_appimage_sha256);
       if (j.windows_sha256) text("windows-sha256", j.windows_sha256);
       if (j.windows_zip_sha256) text("windows-zip-sha256", j.windows_zip_sha256);
+      var assetUrls = {
+        "music-player.apk": j.download_url,
+        "music-player-ios.ipa": j.ios_download_url,
+        "music-player-macos.dmg": j.macos_download_url,
+        "music-player-setup.exe": j.windows_download_url,
+        "music-player-windows.zip": j.windows_zip_download_url,
+        "music-player-linux-amd64.deb": j.linux_deb_download_url,
+        "music-player-linux-x86_64.rpm": j.linux_rpm_download_url,
+        "music-player-linux-x86_64.AppImage": j.linux_appimage_download_url
+      };
+      Array.prototype.slice.call(document.querySelectorAll("a[href]")).forEach(function (a) {
+        var href = a.getAttribute("href") || "";
+        Object.keys(assetUrls).forEach(function (name) {
+          if (assetUrls[name] && href.indexOf("github.com/h3rwthme/Music-/releases/") !== -1 && href.slice(-name.length) === name) {
+            a.href = assetUrls[name];
+          }
+        });
+      });
     })
     .catch(function () { /* offline: pakai teks bawaan halaman */ });
 
